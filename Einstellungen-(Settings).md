@@ -2,6 +2,7 @@
 
 Die Einstellungen für ioBroker.jarvis erfolgen im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).
 
+
 ## Layout (Tabs und Grid)
 
 Über das Layout wird das Aussehen von jarvis, also die Tabs (optional) und Grid, festgelegt.
