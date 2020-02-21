@@ -38,7 +38,7 @@ Die Geräte für ioBroker.jarvis werden im [JSON-Format](https://de.wikipedia.or
 }
 ```
 
-## Beispiel
+## Format (Beispiel)
 
 ```
 {
