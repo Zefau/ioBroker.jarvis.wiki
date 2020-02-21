@@ -15,7 +15,7 @@ Die Einstellungen für ioBroker.jarvis erfolgen im [JSON-Format](https://de.wiki
 
 
 
-## Beispiel einer Einstellung
+## Beispiel einer Einstellung mit 4 Tabs (Spalten: 3, fullscreen, 2 und 3)
 ```
 {
    "layout":{
@@ -125,3 +125,52 @@ Die Einstellungen für ioBroker.jarvis erfolgen im [JSON-Format](https://de.wiki
 }
 ```
 
+## Beispiel einer Einstellung ohne Tabs (3 Spalten)
+```
+{
+   "layout":{
+      "1":{
+         "datetime":{
+            "component":"DateTime",
+            "format":"iiii, dd. MMMM yyyy, HH:mm",
+            "title":"Uhrzeit"
+         },
+         "wetter":{
+            "component":"Weather",
+            "url":"http://api.daswetter.com/index.php?api_lang=de&localidad=98375&affiliate_id=nsbvdokn8791&v=3.0"
+         },
+         "wetter-station":{
+            "component":"StateListHorizontal",
+            "icon":"weather-partly-cloudy"
+         },
+         "licht":{
+            "icon":"lightbulb-group"
+         }
+      },
+      "2":{
+         "haushalt":null,
+         "multimedia":{
+            "icon":"television-play"
+         },
+         "plex":{
+            "component":"Multimedia",
+            "title":null,
+            "icon":null
+         },
+         "music":{
+            "component":"Multimedia",
+            "title":null,
+            "icon":null
+         }
+      },
+      "3":{
+         "familie":{
+            "icon":"account-group"
+         },
+         "türen&fenster":null,
+         "jalousien":null,
+         "heizung":null
+      }
+   }
+}
+```
