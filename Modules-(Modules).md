@@ -1,0 +1,99 @@
+Module dienen der Darstellung von Informationen abhängig des Kontextes.
+
+## Verwendung
+tbd
+
+
+
+
+
+## Liste der Module
+- [AdapterStatus](#modul-adapterstatus)
+- [Chart](#modul-chart)
+- [DateTime](#modul-datetime)
+- [Map](#modul-map)
+- [Multimedia](#modul-multimedia)
+- [StateList *(Standard)*](#modul-statelist*(standard)*)
+- [StateListHorizontal](#modul-statelisthorizontal)
+
+### Modul: AdapterStatus
+#### Kurzbeschreibung
+Zeigt alle installierten Adapter mit ihren Instanzen und dem jeweiligen Status (active & alive, active & not connected, inactive) an.
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| updates | Zeigt aktuelles Updates der Adapter an | `true` oder `false` | `true` |
+| list | Zeigt nur die in `list` aufgeführten Adapter an | Namen der Adapter mit Komma separiert | *alle Adapter* |
+| blacklist | Schließt die in `blacklist` aufgeführten Adapter aus der Liste aus | Namen der Adapter mit Komma separiert |  |
+
+***
+### Modul: Chart
+#### Kurzbeschreibung
+Stellt historische Werte (z.B. aus ioBroker.history) grafisch als Chart mittels [Chart.js](https://www.chartjs.org/) dar.
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| chartHeight | Höhe des Charts | beliebiger Wert | `500px` |
+| chartFilter | Filter die auf das Chart angewandt werden |  |  |
+| chartFilter.selectedTimeRangeValue |  |  |  |
+| chartFilter.selectedTimeRangeUnit |  |  |  |
+| chartFilter.selectedDateTime |  |  | `new Date()` |
+| chartConfig |  |  |  |
+| chartConfig.yAxes |  |  |  |
+| chartConfig.yLeftAxisUnitBefore |  |  |  |
+| chartConfig.yLeftAxisUnitAfter |  |  |  |
+| liveUpdates | Lädt und zeigt Aktualisierungen des Charts direkt an (dynamisches Chart) | `true` oder `false` | `true` |
+
+***
+### Modul: DateTime
+#### Kurzbeschreibung
+Das Modul dient der Anzeige des aktuellen Datums und Zeit.
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| style | Style des Textes | *[CSS-Anweisungen](https://www.w3schools.com/cssref/default.asp) in Javascript Syntax* | `{ fontSize: '1.5rem', textAlign: 'center' }` |
+| format | Format des Datums bzw. der Uhrzeit | [siehe mögliche Werte](https://date-fns.org/v2.9.0/docs/format) | `dd.MM.yyyy HH:mm:ss` |
+
+***
+### Modul: Map
+#### Kurzbeschreibung
+Zeigt eine Karte von [OpenStreetMap](https://www.openstreetmap.de/).
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| defaultZoom | initialer Zoom der Karte | beliebiger numerischer Wert |  |
+| defaultPosition | initiale Position der Karte | Latitude und Longitude mit Komma separiert (z.B. `53.550383, 9.992376`) |  |
+| tooltipDirection | Richtung in die der Tooltip öffnet | `auto`, `center`, `top`, `left`, `right` or `bottom` | `bottom` |
+| tooltipPermanent | Angabe ob der Tooltip permanent ist (`true`) oder nur beim rüberfahren mit der Maus gezeigt wird (`false`) | `true` oder `false` | `true` |
+
+***
+### Modul: Multimedia
+#### Kurzbeschreibung
+Zeigt ein Multimedia-Player an (z.B. Spotify)
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+
+***
+### Modul: StateList *(Standard)*
+#### Kurzbeschreibung
+Zeigt eine Liste von States an
+
+#### Einstellungen (Settings)
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+
+***
+### Modul: StateListHorizontal
+#### Kurzbeschreibung
+Zeigt eine Liste von States horizontal an
+
+#### Einstellungen (Settings)
+siehe Modul `StateList`
+***
+
