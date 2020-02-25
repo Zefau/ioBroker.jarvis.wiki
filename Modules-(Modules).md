@@ -17,6 +17,8 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 | iconStyle| individueller Style des Icons der Box | *[CSS-Anweisungen](https://www.w3schools.com/cssref/default.asp) in Javascript Syntax* | `{ backgroundColor: theme.palette.primary.main, color: '#fff', fontSize: '24px' }` |
 
 
+
+
 ## Liste der Module
 - [AdapterStatus](#modul-adapterstatus)
 - [Chart](#modul-chart)
@@ -66,6 +68,7 @@ Das Modul dient der Anzeige des aktuellen Datums und Zeit.
 | - | - | - | - |
 | style | Style des Textes | *[CSS-Anweisungen](https://www.w3schools.com/cssref/default.asp) in Javascript Syntax* | `{ fontSize: '1.5rem', textAlign: 'center' }` |
 | format | Format des Datums bzw. der Uhrzeit | [siehe mögliche Werte](https://date-fns.org/v2.9.0/docs/format) | `dd.MM.yyyy HH:mm:ss` |
+| sun | Zeigt die Zeiten für Sonnenauf- und -untergang an. | `true` oder `false` | `true` |
 
 ***
 ### Modul: Map
