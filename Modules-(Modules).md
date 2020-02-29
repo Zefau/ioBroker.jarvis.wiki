@@ -19,18 +19,23 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 
 
 
+
 ## Liste der Module
 - [AdapterStatus](#modul-adapterstatus)
 - [Chart](#modul-chart)
 - [DateTime](#modul-datetime)
 - [Map](#modul-map)
 - [Multimedia](#modul-multimedia)
-- [StateList *(Standard)*](#modul-statelist*(standard)*)
+- [StateList](#modul-statelist)
 - [StateListHorizontal](#modul-statelisthorizontal)
 
 ### Modul: AdapterStatus
 #### Kurzbeschreibung
 Zeigt alle installierten Adapter mit ihren Instanzen und dem jeweiligen Status (active & alive, active & not connected, inactive) an.
+
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls AdapterStatus konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/AdapterStatus1.png)</kbd>
 
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
@@ -43,6 +48,10 @@ Zeigt alle installierten Adapter mit ihren Instanzen und dem jeweiligen Status (
 ### Modul: Chart
 #### Kurzbeschreibung
 Stellt historische Werte (z.B. aus ioBroker.history) grafisch als Chart mittels [Chart.js](https://www.chartjs.org/) dar.
+
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls Chart konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/Chart1.png)</kbd>
 
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
@@ -63,6 +72,10 @@ Stellt historische Werte (z.B. aus ioBroker.history) grafisch als Chart mittels 
 #### Kurzbeschreibung
 Das Modul dient der Anzeige des aktuellen Datums und Zeit.
 
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls DateTime konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/DateTime1.png)</kbd>
+
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
 | - | - | - | - |
@@ -74,6 +87,10 @@ Das Modul dient der Anzeige des aktuellen Datums und Zeit.
 ### Modul: Map
 #### Kurzbeschreibung
 Zeigt eine Karte von [OpenStreetMap](https://www.openstreetmap.de/).
+
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls Map konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/Map1.png)</kbd>
 
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
@@ -88,14 +105,28 @@ Zeigt eine Karte von [OpenStreetMap](https://www.openstreetmap.de/).
 #### Kurzbeschreibung
 Zeigt ein Multimedia-Player an (z.B. Spotify)
 
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls Multimedia konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/Multimedia1.png)</kbd>
+
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
 | - | - | - | - |
 
 ***
-### Modul: StateList *(Standard)*
+### Modul: StateList (*Standard Modul*)
 #### Kurzbeschreibung
 Zeigt eine Liste von States an
+
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls StateList konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/StateList1.png)</kbd>
+##### Screenshot 2
+<kbd>![Screenshot des Moduls StateList konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/StateList2.png)</kbd>
+##### Screenshot 3
+<kbd>![Screenshot des Moduls StateList konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/StateList3.png)</kbd>
+##### Screenshot 4
+<kbd>![Screenshot des Moduls StateList konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/StateList4.png)</kbd>
 
 #### Einstellungen (Settings)
 | Parameter | Beschreibung | mögliche Werte | Standard |
@@ -105,6 +136,10 @@ Zeigt eine Liste von States an
 ### Modul: StateListHorizontal
 #### Kurzbeschreibung
 Zeigt eine Liste von States horizontal an
+
+#### Beispiel Screenshots
+##### Screenshot 1
+<kbd>![Screenshot des Moduls StateListHorizontal konnte nicht geladen werden!](https://raw.githubusercontent.com/Zefau/ioBroker.jarvis/master/jarvis/documentation/Modules/StateListHorizontal1.png)</kbd>
 
 #### Einstellungen (Settings)
 siehe Modul `StateList`
