@@ -9,34 +9,34 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 
 ```
 {
-   "GeräteId":{
-      "name":"Name des Geräts",
-      "room":"Raum in dem sich das Gerät befindet", // optional
-      "function":"Gewerk / Funktion des Geräts, z.B. light, blind, door, heating",
-      "states":{
-         "power":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.on",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.on"
-         },
-         "level":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.level",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.level"
-         },
-         "colorTemperature":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature"
-         },
-         "rgb":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.rgb",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.rgb"
-         }
-      },
-      "jarvis":{
-         "group":"Licht",
-         "subgroup":"Küche",
-         "sort":22
+      "GeräteId":{
+            "name":"Name des Geräts",
+            "room":"Raum in dem sich das Gerät befindet", // optional
+            "function":"Gewerk / Funktion des Geräts, z.B. light, blind, door, heating",
+            "states":{
+                  "power":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.on",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.on"
+                  },
+                  "level":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.level",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.level"
+                  },
+                  "colorTemperature":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature"
+                  },
+                  "rgb":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.rgb",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.rgb"
+                  }
+            },
+            "jarvis":{
+                  "group":"Licht",
+                  "subgroup":"Küche",
+                  "sort":22
+            }
       }
-   }
 }
 ```
 
@@ -44,37 +44,36 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 
 ```
 {
-   "light_cabinet":{
-      "name":"Oberschrank",
-      "room":"kitchen",
-      "function":"light",
-      "states":{
-         "power":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.on",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.on"
-         },
-         "level":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.level",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.level"
-         },
-         "colorTemperature":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature"
-         },
-         "rgb":{
-            "state":"hue-extended.0.lights.023-licht_oberschrank.action.rgb",
-            "action":"hue-extended.0.lights.023-licht_oberschrank.action.rgb"
-         }
+      "light_cabinet":{
+            "name":"Oberschrank",
+            "room":"kitchen",
+            "function":"light",
+            "states":{
+                  "power":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.on",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.on"
+                  },
+                  "level":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.level",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.level"
+                  },
+                  "colorTemperature":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature"
+                  },
+                  "rgb":{
+                        "state":"hue-extended.0.lights.023-licht_oberschrank.action.rgb",
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.rgb"
+                  }
+            },
+            "jarvis":{
+                  "group":"Licht",
+                  "subgroup":"Küche",
+                  "sort":22
+            }
       },
-      "jarvis":{
-         "group":"Licht",
-         "subgroup":"Küche",
-         "sort":22
-      }
-   },
-   
-   ... weitere Geräte ...
-   
+      
+       ... weitere Geräte ...
 }
 ```
 
@@ -130,10 +129,10 @@ Diese Standard-Werte können durch die Felder `value`, `unit`, `icon` oder `stat
 "tv_livingroom":{
       ... Koonfigruation des Geräts ...
       "jarvis":{
-         ... andere Felder ...
-         "icon":{
-            "... Zustand des States ...": "... individuelle Konfigruation ..."
-         }
+            ... andere Felder ...
+            "icon":{
+                  "... Zustand des States ...": "... individuelle Konfigruation ..."
+            }
       }
 }
 ```
@@ -144,24 +143,25 @@ Nachfolgend ein Beispiel für `icon`, welche in Abhängigkeit des Wertes des Sta
 
 ```
 "tv_livingroom":{
-   "name":"TV (Wohnzimmer)",
-   "room":"living_room",
-   "function":"entertainment",
-   "states":{
-      "power":{
-         "state":"javascript.0.smarthome._status.entertainment.tvOn",
-         "action":"javascript.0.smarthome.actions.entertainment.tvOnOff"
+      "name":"TV (Wohnzimmer)",
+      "room":"living_room",
+      "function":"entertainment",
+      "states":{
+            "power":{
+                  "state":"javascript.0.smarthome._status.entertainment.tvOn",
+                  "action":"javascript.0.smarthome.actions.entertainment.tvOnOff"
+            }
+            ... weitere States ...
       },
       "jarvis":{
-         "label":"Fernseher",
-         "group":"Multimedia",
-         "sort":1,
-         "icon":{
-            "true":"television",
-            "false":"television-off"
-         }
+            "label":"Fernseher",
+            "group":"Multimedia",
+            "sort":1,
+            "icon":{
+                  "true":"television",
+                  "false":"television-off"
+            }
       }
-   }
 }
 ```
 
@@ -172,11 +172,11 @@ Analog dazu kann auch ein anderer Wert für den Wert des States angezeigt werden
 "tv_livingroom":{
       ... Koonfigruation des Geräts ...
       "jarvis":{
-         ... andere Felder ...
-         "state":{
-            "true":"TV angeschaltet",
-            "false":"TV ausgeschaltet"
-         }
+            ... andere Felder ...
+            "state":{
+                  "true":"TV angeschaltet",
+                  "false":"TV ausgeschaltet"
+            }
       }
 }
 ```
@@ -189,16 +189,16 @@ Die Styles können für Icons (`icon`) oder den State Wert (`state`) angepasst w
 "tv_livingroom":{
       ... Koonfigruation des Geräts ...
       "jarvis":{
-         ... andere Felder ...
-         "styles":{
-            "icon": "... Styles für das Icon ...",
-            "state": "... Styles für den State ...",
-         }
+            ... andere Felder ...
+            "styles":{
+                  "icon": "... Styles für das Icon ...",
+                  "state": "... Styles für den State ...",
+            }
       }
 }
 ```
 
-##### Beispiel `style`
+##### Beispiel `style` für `state`
 ```
 "tv_livingroom":{
       ... Koonfigruation des Geräts ...
