@@ -101,23 +101,23 @@ Der Datenpunkt im Feld `state` wird in jarvis geladen und anzeigt. Aktionen / Ve
 Der `primaryStateKey` ist der erste Eintrag unter `states`, respektive ist `secondaryStateKey` der zweite Eintrag unter `states`. In den meisten Modulen werden diese States primär genutzt und angezeigt. Alle weiteren Einträge unter `states` werden im Popup-Dialog (also in den Details) angezeigt.
 
 ### Feld `jarvis`
-Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor:
+Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (alle Felder sind optional, außer `group`):
 
-| Feld | Bedeutung | Beschreibung | Beispiel |
-| ---- | --------- | ------------ | -------- |
-| `group` | Gruppierung des Geräts | Mit der Gruppe können mehrere Geräte zusammengefasst angezeigt werden. | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Gruppe mit 4 Geräten. |
-| `sort` | Sortierung des Geräts | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | - |
-| `primaryStateKey` | Primär angezeigter State | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | - |
-| `secondaryStateKey` | Sekundär angezeigter State | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | - |
-| `ignoredStates` | - | - | - |
-| `hiddenStates` | - | - | - |
-| `value` | - | - | - |
-| `state` | - | - | - |
-| `unit` | - | - | - |
-| `icon` | - | - | - |
-| `style` | - | - | - |
-| `label` | - | - | - |
-| `divider` | - | - | - |
+| Feld | Beschreibung | Beispiel |
+| ---- | ------------ | -------- |
+| `group` | Mit der Gruppe können mehrere Geräte zusammengefasst / gruppiert angezeigt werden. | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Gruppe mit 4 Geräten. |
+| *`sort`* | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | - |
+| *`primaryStateKey`* | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | - |
+| *`secondaryStateKey`* | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | - |
+| *`ignoredStates`* | Liste mit States, die von jarvis ignoriert (und damit nicht geladen) werden. | - |
+| *`hiddenStates`* | Liste mit States, die von jarvis zwar geladen, aber nicht angezeigt werden. | - |
+| `value` | - | - |
+| `state` | - | - |
+| `unit` | - | - |
+| `icon` | - | - |
+| `style` | - | - |
+| `label` | alternativer Bezeichner des Geräts als Anzeige-Name | - |
+| `divider` | Fügt einen Trennstrich vor (`before`) oder nach (`after`) dem Gerät ein (abhängig des Moduls). | - |
 
 Alle weiteren Einträge sind spezifische Einstellungen für die jeweiligen Module, siehe dazu [Liste der Module](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#liste-der-module).
 
