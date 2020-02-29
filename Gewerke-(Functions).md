@@ -1,14 +1,16 @@
 ## Einführung
 
-Grundsätzlich werden alle Geräte unabhängig des Gewerks / der Funktion unterstützt. Für bestimmte Gewerke gibt es zusätzliche Einstellungen, die die Standard-Einstellungen überschreiben.
+Grundsätzlich werden alle Geräte unabhängig des Gewerks / der Funktion unterstützt. Für bestimmte Gewerke gibt es zusätzliche Einstellungen für die `states`, die die Standard-Einstellungen überschreiben.
 
 
 ## Beschreibung
 
-Nachfolgend eine Liste der Gewerke, für die jarvis zusätzliche Einstellungen bereithält.
-Das Gewerk bzw. die Funktion wird je Gerät mittels `function` festgelegt, siehe dazu [die Übersicht der Felder für die Geräte](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#%C3%9Cbersicht). Die `function` ist Grundlage für die spezifischen Einstellungen (`value`, `unit`, `icon` oder `state`).
+Nachfolgend eine Liste der Gewerke, für die jarvis zusätzliche Einstellungen für die `states` bereithält.
+Das Gewerk bzw. die Funktion wird je Gerät mittels `function` festgelegt, siehe dazu [die Übersicht der Felder für die Geräte](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#%C3%9Cbersicht). Die `function` ist Grundlage für die spezifischen Einstellungen (`value`, `unit`, `icon` oder `state`) der `states`.
 
-Beispielsweise werden für das Gewerk `heating` 
+Beispielsweise werden für ein Gerät des Gewerks `heating` spezielle Einstellungen für 4 `states` definiert. So wird für den als `setTemperature` definierten Eintrag unter `states` die Einheit (`unit`) sowie ein eigenes Icon (`icon`, vgl. [Material Design Icons](https://materialdesignicons.com/)) festgelegt. 
+
+Insgesamt können die folgenden spezifischen Einstellungen angepasst werden:
 
 | Spezifische Einstellung | Bedeutung |
 | ----------------------- | --------- |
