@@ -105,8 +105,7 @@ Um nun in den Tabs bzw. im Grid die Geräte anzuzeigen, wird die entsprechende G
 }
 ```
 
-Die weitere Verschachtelung der Gruppe dient der Angabe von spezifischen Einstellungen für das genutzte Modul, siehe [
-Liste der Module](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#liste-der-module).
+Die weitere Verschachtelung der Gruppe dient der Angabe der [globalen Einstellungen](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#globale-einstellungen-f%C3%BCr-module) oder [spezifischen Einstellungen für das jeweils genutzte Modul](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#liste-der-module).
 
 Die Angabe `"component":"DateTime"` lädt das Modul `DateTime`. Wird `component` nicht angegeben, wird standardmäßig das Modul `StateList` geladen (wie im obigen Beispiel).
 
