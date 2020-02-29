@@ -120,9 +120,101 @@ Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (a
 | *`value`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
 
 
-#### Felder zur Individualisierung
-Für die Felder `style`, `value`, `unit`, `icon` oder `state` greifen abhängig der angegebenen `function` des Geräts vordefinierte Werte, siehe [Gewerke (Functions)](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)).
+#### Individualisierung der Werte
+Für die Felder `value`, `unit`, `icon` oder `state` greifen abhängig der angegebenen `function` des Geräts vordefinierte Werte, siehe [Gewerke (Functions)](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)).
 
-Diese Standard-Werte können durch die Felder `style`, `value`, `unit`, `icon` oder `state` aber auch sehr individuell (auch in Abhängigkeit des Wertes eines States) überschrieben werden.
+Diese Standard-Werte können durch die Felder `value`, `unit`, `icon` oder `state` aber auch sehr individuell (auch in Abhängigkeit des Wertes eines States) überschrieben werden.
+
+##### Struktur
+```
+"tv_livingroom":{
+      ... Koonfigruation des Geräts ...
+      "jarvis":{
+         ... andere Felder ...
+         "icon":{
+            "... Zustand des States ...": "... individuelle Konfigruation ..."
+         }
+      }
+}
+```
 
 
+##### Beispiel `icon`
+Nachfolgend ein Beispiel für `icon`, welche in Abhängigkeit des Wertes des States (`true` oder `false`, aber auch alle anderen Werte) ein individuelles Icon lädt:
+
+```
+"tv_livingroom":{
+   "name":"TV (Wohnzimmer)",
+   "room":"living_room",
+   "function":"entertainment",
+   "states":{
+      "power":{
+         "state":"javascript.0.smarthome._status.entertainment.tvOn",
+         "action":"javascript.0.smarthome.actions.entertainment.tvOnOff"
+      },
+      "jarvis":{
+         "label":"Fernseher",
+         "group":"Multimedia",
+         "sort":1,
+         "icon":{
+            "true":"television",
+            "false":"television-off"
+         }
+      }
+   }
+}
+```
+
+##### Beispiel `state`
+Analog dazu kann auch ein anderer Wert für den Wert des States angezeigt werden.
+
+```
+"tv_livingroom":{
+      ... Koonfigruation des Geräts ...
+      "jarvis":{
+         ... andere Felder ...
+         "state":{
+            "true":"TV angeschaltet",
+            "false":"TV ausgeschaltet"
+         }
+      }
+}
+```
+
+#### Individualisierung der Styles
+Die Styles können für Icons (`icon`) oder den State Wert (`state`) angepasst werden.
+
+##### Struktur
+```
+"tv_livingroom":{
+      ... Koonfigruation des Geräts ...
+      "jarvis":{
+         ... andere Felder ...
+         "styles":{
+            "icon": "... Styles für das Icon ...",
+            "state": "... Styles für den State ...",
+         }
+      }
+}
+```
+
+##### Beispiel `style`
+```
+"tv_livingroom":{
+      ... Koonfigruation des Geräts ...
+      "jarvis":{
+            ... andere Felder ...
+            "styles":{
+                  "state":{
+                        "true":{
+                              "color":"#090",
+                              "fontWeight":"bold"
+                        },
+                        "false":{
+                              "color":"#999"
+                        }
+                  }
+            }
+      }
+}
+```
