@@ -119,5 +119,9 @@ Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (a
 | *`label`* | alternativer Bezeichner des Geräts als Anzeige-Name | - |
 | *`divider`* | Fügt einen Trennstrich vor (`before`) oder nach (`after`) dem Gerät ein (abhängig des Moduls). | `before` (Standard) oder `after` |
 
-Alle weiteren Einträge sind spezifische Einstellungen für die jeweiligen Module, siehe dazu [Liste der Module](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#liste-der-module).
+#### Felder zur Individualisierung
+Für die Felder `value`, `unit`, `icon` oder `state` greifen abhängig der angegebenen `function` des Geräts vordefinierte Werte, siehe [Gewerke (Functions)](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)).
+
+Diese Standard-Werte können durch die Felder `value`, `unit`, `icon` oder `state` aber auch sehr individuell (auch in Abhängigkeit des Wertes eines States) überschrieben werden.
+
 
