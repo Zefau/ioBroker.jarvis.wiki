@@ -1,6 +1,6 @@
 ## Einführung
 
-Die Geräte für ioBroker.jarvis werden im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation) definiert und sind in den Datenpunkt jarvis.0.devices zu schreiben bzw. zu speichern.
+Die Geräte für ioBroker.jarvis werden im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation) definiert und sind in den Datenpunkt `jarvis.0.devices` zu schreiben bzw. zu speichern.
 
 Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter.curiousconcept.com/) hinsichtlich der korrekten Syntax getestet und validiert werden.
 
