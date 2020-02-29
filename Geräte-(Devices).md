@@ -102,7 +102,7 @@ Die Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor:
 
 | Feld | Bedeutung | Beschreibung | Beispiel |
 | ---- | --------- | ------------ | -------- |
-| `group` | Gruppierung des Geräts | Mit der Gruppe können mehrere Geräte zusammengefasst angezeigt werden | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Liste mit 4 Geräten. |
-| `subgroup` | Gruppe des Geräts | Innerhalb einer Gruppe (Geräte mit derselben `group`) können | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList4.png) zeigt eine Liste mit vielen Lichtern, die nach den Räumen untergruppiert sind.
+| `group` | Gruppierung des Geräts | Mit der Gruppe können mehrere Geräte zusammengefasst angezeigt werden. | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Liste mit 4 Geräten. |
+| `subgroup` | Untergruppierung des Geräts | Untergruppierung von Geräten innerhalb einer Gruppe (Geräte mit derselben `group`). | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList4.png) zeigt eine Liste mit vielen Lichtern, die nach den Räumen untergruppiert sind.
 | `sort` | Sortierung des Geräts | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | - |
 
