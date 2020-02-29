@@ -103,25 +103,26 @@ Der `primaryStateKey` ist der erste Eintrag unter `states`, respektive ist `seco
 ### Feld `jarvis`
 Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (alle Felder sind *optional*, außer **`group`**):
 
-| Feld | Beschreibung | mögliche Werte / Beispiel |
+| Feld (alphabetisch) | Beschreibung | mögliche Werte / Beispiel |
 | ---- | ------------ | -------- |
+| *`divider`* | Fügt einen Trennstrich vor (`before`) oder nach (`after`) dem Gerät ein (abhängig des Moduls). | `before` (Standard) oder `after` |
 | **`group`** | Mit der Gruppe können mehrere Geräte zusammengefasst / gruppiert angezeigt werden. [Dieses Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Gruppe mit 4 Geräten. | *beliebiger Name / Wert* |
-| *`sort`* | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | *numerischer Wert* |
+| *`hiddenStates`* | Liste mit States, die von jarvis zwar geladen, aber nicht angezeigt werden. | - |
+| *`icon`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`ignoredStates`* | Liste mit States, die von jarvis ignoriert (und damit nicht geladen) werden. | - |
+| *`label`* | alternativer Bezeichner des Geräts als Anzeige-Name | - |
 | *`primaryStateKey`* | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | *ein Eintrag aus `states`* |
 | *`secondaryStateKey`* | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | *ein Eintrag aus `states`* |
-| *`ignoredStates`* | Liste mit States, die von jarvis ignoriert (und damit nicht geladen) werden. | - |
-| *`hiddenStates`* | Liste mit States, die von jarvis zwar geladen, aber nicht angezeigt werden. | - |
-| *`value`* | - | - |
-| *`state`* | - | - |
-| *`unit`* | - | - |
-| *`icon`* | - | - |
-| *`style`* | - | - |
-| *`label`* | alternativer Bezeichner des Geräts als Anzeige-Name | - |
-| *`divider`* | Fügt einen Trennstrich vor (`before`) oder nach (`after`) dem Gerät ein (abhängig des Moduls). | `before` (Standard) oder `after` |
+| *`sort`* | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | *numerischer Wert* |
+| *`state`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`style`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`unit`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`value`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+
 
 #### Felder zur Individualisierung
-Für die Felder `value`, `unit`, `icon` oder `state` greifen abhängig der angegebenen `function` des Geräts vordefinierte Werte, siehe [Gewerke (Functions)](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)).
+Für die Felder `style`, `value`, `unit`, `icon` oder `state` greifen abhängig der angegebenen `function` des Geräts vordefinierte Werte, siehe [Gewerke (Functions)](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)).
 
-Diese Standard-Werte können durch die Felder `value`, `unit`, `icon` oder `state` aber auch sehr individuell (auch in Abhängigkeit des Wertes eines States) überschrieben werden.
+Diese Standard-Werte können durch die Felder `style`, `value`, `unit`, `icon` oder `state` aber auch sehr individuell (auch in Abhängigkeit des Wertes eines States) überschrieben werden.
 
 
