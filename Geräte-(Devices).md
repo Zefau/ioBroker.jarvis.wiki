@@ -77,3 +77,32 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
    
 }
 ```
+
+## Beschreibung
+### Übersicht
+| Feld | Bedeutung |
+| ---- | --------- |
+| `name` | Name des Geräts |
+| `room` | Raum in dem sich das Gerät befindet |
+| `function` | Funktion / Gewerk des Geräts (z. B. `light`, `heating`), [siehe aktuell unterstütze Gewerke](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)#liste-der-gewerke) |
+| `states` | Die durch das Gerät unterstützten Datenpunkte / Zustände / States |
+| `jarvis` | Anzeige-Einstellungen für jarvis |
+
+### Feld `states`
+Jeder unterstützter Zustand erhält einen Bezeichner. Dieser Bezeichner kann frei gewählt werden und wird in jarvis entsprechend geladen und anzeigt.
+
+Abhängig des Gewerks gibt es fest definierte Zustände, die entsprechend in den Modulen angezeigt werden. Diese fest definierten Zustände je Gewerk sind in der [Liste unterstützer Gewerke](https://github.com/Zefau/ioBroker.jarvis/wiki/Gewerke-(Functions)#liste-der-gewerke) dokumentiert.
+
+Im obigen Beispiel wird das Gerät `light_cabinet` als Gewerk / Funktion `light` (also Licht) definiert. Dieses Gewerk sieht beispielsweise feste Zustände vor, die das Gerät an- oder ausschalten (`power`), die Helligkeit (`level`) oder die Farbe (Farbtemperatur `colorTemperature` oder Farbe `rgb`, `hsv`, `hex` oder `hue`) verändern lassen.
+
+Der Datenpunkt im Feld `state` wird in jarvis geladen und anzeigt. Aktionen / Veränderungen werden auf den Datenpunkt im Feld `action` angewandt. Beide Datenpunkte können gleich sein, wie im obigen Beispiel. Im Falle von HomeMatic IP kann es sich aber auch um unterschiedliche Datenpunkte handeln, z.B. `state` `hm-rpc.0.00021A498B52F5.3.STATE`, aber `action` `hm-rpc.0.00021A498B52F5.4.STATE`.
+
+### Feld `jarvis`
+Die Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor:
+
+| Feld | Bedeutung | Beschreibung | Beispiel |
+| ---- | --------- | ------------ | -------- |
+| `group` | Gruppierung des Geräts | Mit der Gruppe können mehrere Geräte zusammengefasst angezeigt werden | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Liste mit 4 Geräten. |
+| `subgroup` | Gruppe des Geräts | Innerhalb einer Gruppe (Geräte mit derselben `group`) können | [Das Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList4.png) zeigt eine Liste mit vielen Lichtern, die nach den Räumen untergruppiert sind.
+| `sort` | Sortierung des Geräts | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | - |
+
