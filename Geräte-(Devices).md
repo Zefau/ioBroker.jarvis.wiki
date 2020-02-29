@@ -109,6 +109,15 @@ Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor:
 | `sort` | Sortierung des Geräts | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | - |
 | `primaryStateKey` | Primär angezeigter State | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | - |
 | `secondaryStateKey` | Sekundär angezeigter State | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | - |
+| `ignoredStates` | - | - | - |
+| `hiddenStates` | - | - | - |
+| `value` | - | - | - |
+| `state` | - | - | - |
+| `unit` | - | - | - |
+| `icon` | - | - | - |
+| `style` | - | - | - |
+| `label` | - | - | - |
+| `divider` | - | - | - |
 
 Alle weiteren Einträge sind spezifische Einstellungen für die jeweiligen Module, siehe dazu [Liste der Module](https://github.com/Zefau/ioBroker.jarvis/wiki/Modules-(Modules)#liste-der-module).
 
