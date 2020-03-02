@@ -10,7 +10,6 @@ Felder zur Individualisierung](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger
 ### Beispiel für `jarvis.0.devices`
 ```
 {
-   },
    "location_home":{
       "name":"Home",
       "function":"location",
