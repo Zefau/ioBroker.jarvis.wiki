@@ -226,7 +226,6 @@ Felder zur Individualisierung](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger
          "power":{
             "state":"sonoff.0.DVES_92424C.POWER",
             "action":"javascript.0.smarthome.actions.entertainment.plexOnOff"
-            }
          },
          "playback":{
             "action":"javascript.0.smarthome.actions.entertainment.plexPlayback"
@@ -509,7 +508,7 @@ Felder zur Individualisierung](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger
             "action":"hm-rpc.0.0013570996046E.4.LEVEL"
          },
          "level2":{
-            "state":"hm-rpc.0.0013570996046E.3.LEVEL_2"
+            "state":"hm-rpc.0.0013570996046E.3.LEVEL_2",
             "action":"hm-rpc.0.0013570996046E.4.LEVEL_2"
          },
          "activity":{
