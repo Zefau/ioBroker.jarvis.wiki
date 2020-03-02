@@ -8,6 +8,8 @@ Felder zur Individualisierung](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger
 
 ## Schnell-Start
 ### Beispiel für `jarvis.0.devices`
+_* please ignore `subscribe` and `cloud` since this is used by myself outside of jarvis._
+
 ```
 {
    "location_home":{
