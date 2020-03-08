@@ -22,6 +22,7 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 | language | Spracheinstellung von jarvis | `de` oder `en` | *Sprache des Browsers* |
 | pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` |
 | pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon |
+| tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` |
 | translations | benutzerspezifische Übersetzungen |  |  |
 | layout | Layout von jarvis | [siehe Layout-Einstellungen](https://github.com/Zefau/ioBroker.jarvis/wiki/Einstellungen:-Layout) | n/a |
 
