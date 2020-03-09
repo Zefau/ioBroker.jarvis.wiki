@@ -20,11 +20,15 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 | Parameter | Beschreibung | mögliche Werte | Standard |
 | - | - | - | - |
 | language | Spracheinstellung von jarvis | `de` oder `en` | *Sprache des Browsers* |
-| pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` |
-| pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon |
-| tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` |
-| translations | benutzerspezifische Übersetzungen | siehe [Abschnitt Einstellung `translations`](#einstellung-translations) | - |
 | layout | Layout von jarvis | [siehe Layout-Einstellungen](https://github.com/Zefau/ioBroker.jarvis/wiki/Einstellungen:-Layout) | n/a |
+| pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon |
+| pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` |
+| tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` |
+| theme | benutzerspezifische Theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | primary: `blue[700]`, secondary: `pink` |
+| translations | benutzerspezifische Übersetzungen | siehe Abschnitt [Einstellung `translations`](#einstellung-translations) | - |
+
+### Einstellung `theme `
+https://material-ui.com/customization/color/#color-system
 
 ### Einstellung `translations`
 #### Format
