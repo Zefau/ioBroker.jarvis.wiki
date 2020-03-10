@@ -24,11 +24,33 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 | pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon |
 | pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` |
 | tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` |
-| theme | benutzerspezifische Theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | primary: `blue[700]`, secondary: `pink` |
+| theme | benutzerspezifische Theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | primary: `blue|700`, secondary: `pink` |
 | translations | benutzerspezifische Übersetzungen | siehe Abschnitt [Einstellung `translations`](#einstellung-translations) | - |
 
 ### Einstellung `theme `
-https://material-ui.com/customization/color/#color-system
+#### Format
+```
+{
+   ... weitere Einstellungen ...
+   "theme": {
+      "primary": ... Farbwert ...
+      "secondary": ... Farbwert ...
+   }
+}
+```
+
+Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE|SHADE` (z.B. `blue|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden.
+
+
+#### Beispiel
+```
+{
+   "theme":{
+      "primary":"red|500",
+      "secondary":"#4a148c"
+   }
+}
+```
 
 ### Einstellung `translations`
 #### Format
