@@ -20,7 +20,8 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
                   },
                   "level":{
                         "state":"hue-extended.0.lights.023-licht_oberschrank.action.level",
-                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.level"
+                        "action":"hue-extended.0.lights.023-licht_oberschrank.action.level",
+                        "label": "Mein eigenes Label für Helligkeit"
                   },
                   "colorTemperature":{
                         "state":"hue-extended.0.lights.023-licht_oberschrank.action.colorTemperature",
@@ -95,6 +96,8 @@ Abhängig des Gewerks gibt es fest definierte Zustände, die entsprechend in den
 Im obigen Beispiel wird das Gerät `light_cabinet` als Gewerk / Funktion `light` (also Licht) definiert. Dieses Gewerk sieht beispielsweise feste Zustände vor, die das Gerät an- oder ausschalten (`power`), die Helligkeit (`level`) oder die Farbe (Farbtemperatur `colorTemperature` oder Farbe `rgb`, `hsv`, `hex` oder `hue`) verändern lassen.
 
 Der Datenpunkt im Feld `state` wird in jarvis geladen und anzeigt. Aktionen / Veränderungen werden auf den Datenpunkt im Feld `action` angewandt. Beide Datenpunkte können gleich sein, wie im obigen Beispiel. Im Falle von HomeMatic IP kann es sich aber auch um unterschiedliche Datenpunkte handeln, z.B. `state` `hm-rpc.0.00021A498B52F5.3.STATE`, aber `action` `hm-rpc.0.00021A498B52F5.4.STATE`.
+
+Um einen eigenen Bezeichner bzw. ein eigenes Label für den State anzuzeigen, kann `label` genutzt werden.
 
 #### `primaryStateKey` und `secondaryStateKey`
 Der `primaryStateKey` ist der erste Eintrag unter `states`, respektive ist `secondaryStateKey` der zweite Eintrag unter `states`. In den meisten Modulen werden diese States primär genutzt und angezeigt. Alle weiteren Einträge unter `states` werden im Popup-Dialog (also in den Details) angezeigt.
