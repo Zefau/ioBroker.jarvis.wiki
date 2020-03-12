@@ -24,30 +24,42 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 | pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon |
 | pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` |
 | tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` |
-| theme | benutzerspezifische Theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | primary: `blue\|700`, secondary: `pink` |
+| theme | benutzerspezifisches theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | - |
+| themeColorPrimary | benutzerspezifische Primärfarbe | Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE\|SHADE` (z.B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden. | primary: `blue\|700` |
+| themeColorSecondary | benutzerspezifische Sekundärfarbe | Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE\|SHADE` (z.B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden. | secondary: `pink` |
 | translations | benutzerspezifische Übersetzungen | siehe Abschnitt [Einstellung `translations`](#einstellung-translations) | - |
 
 ### Einstellung `theme `
+Alle Einstellungen des Themes können mit der Einstellung `theme` überschrieben werden.
+
 #### Format
 ```
 {
    ... weitere Einstellungen ...
    "theme": {
-      "primary": ... Farbwert ...
-      "secondary": ... Farbwert ...
+      ... Theme Einstellungen ...
    }
 }
 ```
 
-Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE|SHADE` (z.B. `blue|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden.
+Alle Theme Einstellungen sind unter [Theme-Konfigurationsvariablen](https://material-ui.com/de/customization/theming/#theme-konfigurationsvariablen) dokumentiert.
 
 
 #### Beispiel
 ```
 {
    "theme":{
-      "primary":"red|500",
-      "secondary":"#4a148c"
+      "typography":{
+         "subtitle1":{
+            "fontSize":12
+         },
+         "body1":{
+            "fontWeight":500
+         },
+         "button":{
+            "fontStyle":"italic"
+         }
+      }
    }
 }
 ```
