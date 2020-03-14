@@ -95,6 +95,17 @@ level2: {
 		'>90': 'window-shutter-open',
 		'<=90': 'window-shutter'
 	}
+},
+activity: {
+	val: (val, stateKey, device) => getActivityType(device.options.manufacturer, val),
+	icon: {
+		true: 'pan-vertical',
+		false: 'dots-vertical',
+	},
+	state: {
+		true: i18n.t('blind#activity#true'),
+		false: i18n.t('blind#activity#false'),
+	}
 }
 ```
 
@@ -102,20 +113,22 @@ level2: {
 ```
 open: {
 	icon: {
-		'true': 'door-open',
-		'false': 'door-closed'
+		true: 'door-open',
+		false: 'door-closed'
 	},
 	state: {
-		'true': 'open',
-		'false': 'closed'
+		true: i18n.t('door#open#true'),
+		false: i18n.t('door#open#false')
 	},
+},
+lock: {
 }
 ```
 
 ### Gewerk / Function: Heizung (heating)
 ```
 temperature: {
-	value: (val) => val.toFixed(1),
+	value: val => val.toFixed(1),
 	unit: ' °C'
 },
 setTemperature: {
@@ -139,14 +152,14 @@ power: {
 	},
 },
 level: {
-	value: (val) => val > 0 && val <= 1 ? val * 100 : val,
-	unit: (value) => value !== 'off' ? ' %' : null,
+	value: val => val > 0 && val <= 1 ? val * 100 : val,
+	unit: val => val > 0 ? ' %' : null,
 	icon: {
 		'default': 'lightbulb-on',
 		'0': 'lightbulb-off-outline'
 	},
 	state: {
-		'0': 'off'
+		'0': i18n.t('light#level#off')
 	},
 },
 colorTemperature: {
@@ -155,43 +168,47 @@ colorTemperature: {
 	},
 	unit: ' °K'
 },
-hue: {
-	icon: {
-		'default': 'palette',
-	},
-	unit: ' °'
-},
-rgb: {
-	icon: {
-		'default': 'palette',
-	},
-	unit: ' °'
-},
-hsv: {
-	icon: {
-		'default': 'palette',
-	},
-	unit: ' °'
-},
-hex: {
-	icon: {
-		'default': 'palette',
-	},
-	unit: ' °'
-}
+hue: color,
+rgb: color,
+hsv: color,
+hex: color
 ```
 
 ### Gewerk / Function: Orte (location)
 ```
 position: {
-	icon: 'home'
-}
+	icon: 'map-marker'
+},
+presence: {
+	icon: {
+		true: 'map-marker-radius',
+		false: 'map-marker-remove-outline'
+	},
+	state: {
+		true: i18n.t('location#presence#true'),
+		false: i18n.t('location#presence#false'),
+	},
+},
+users: {
+	icon: {
+		'': 'account-group-outline',
+		'default': 'account-group'
+	},
+	state: {
+		'': i18n.t('location#users#empty')
+	},
+},
 ```
 
 ### Gewerk / Function: Benutzer (user)
 ```
 position: {
+	icon: 'map-marker'
+},
+location: {
 	icon: 'account'
+},
+battery: {
 }
 ```
 
@@ -199,12 +216,12 @@ position: {
 ```
 open: {
 	icon: {
-		'true': 'window-open-variant',
-		'false': 'window-closed-variant'
+		true: 'window-open-variant',
+		false: 'window-closed-variant'
 	},
 	state: {
-		'true': 'open',
-		'false': 'closed'
+		true: i18n.t('window#open#true'),
+		false: i18n.t('window#open#false')
 	},
 }
 ```
