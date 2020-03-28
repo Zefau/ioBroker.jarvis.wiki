@@ -15,22 +15,22 @@ Alle Eingaben können mit dem [JSON Formatter & Validator](https://jsonformatter
 }
 ```
 
+## in jarvis konfigurierbare Einstellungen
+### Page Settings
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| language | Spracheinstellung von jarvis | `{"de":"Deutsch","en":"English"}` |  |
+| pageFavicon | Favicon im Browser | base64 Wert der Grafik |  |
+| pageTitle | Titel im Browser | beliebiger text | `jarvis - just another remarkable vis` |
+### Theme Settings
+| Parameter | Beschreibung | mögliche Werte | Standard |
+| - | - | - | - |
+| themeColorPrimary | Primäre Farbe des Themes | [Der Farbwert kann ein Wert aus der Farbpalette in der Form `HUE\|SHADE` (z. B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden.](https://material-ui.com/customization/color/#color-palette) | `blue\|700` |
+| themeColorSecondary | Sekundäre Farbe des Themes | [Der Farbwert kann ein Wert aus der Farbpalette in der Form `HUE\|SHADE` (z. B. `pink`) sein. Alternativ kann ein Hex oder RGB angegeben werden.](https://material-ui.com/customization/color/#color-palette) | `pink` |
+| defaultBoxIcon | Standard Widget-Box Icon | beliebiger text | `home` |
 
-## Verfügbare Einstellungen
-| Parameter | Beschreibung | mögliche Werte | Standard | in jarvis konfigurierbar<sup>1</sup> |
-| - | - | - | - |:-:|
-| language | Spracheinstellung von jarvis | `de` oder `en` | *Sprache des Browsers* | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| layout | Layout von jarvis | [siehe Layout-Einstellungen](https://github.com/Zefau/ioBroker.jarvis/wiki/Einstellungen:-Layout) | n/a | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) |
-| pageFavicon | Favicon im Browser | base64 Wert der Grafik | jarvis Standard Icon | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| pageTitle | Titel im Browser | beliebiger Wert | `jarvis - just another remarkable vis` | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| tabsHideLabels | Tab Bar Labels nicht anzeigen | `true`/`false` | `false` | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| theme | benutzerspezifisches theme | siehe Abschnitt [Einstellung `theme`](#einstellung-theme) | - | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) |
-| themeColorPrimary | benutzerspezifische Primärfarbe | Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE\|SHADE` (z.B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden. | primary: `blue\|700` | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| themeColorSecondary | benutzerspezifische Sekundärfarbe | Der Farbwert kann ein Wert aus der [Farbpalette](https://material-ui.com/customization/color/#color-palette) in der Form `HUE\|SHADE` (z.B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden. | secondary: `pink` | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) |
-| translations | benutzerspezifische Übersetzungen | siehe Abschnitt [Einstellung `translations`](#einstellung-translations) | - | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) |
 
-<sup>1</sup> in jarvis als Option verfügbar und konfigurierbar
-
+## Experten-Einstellungen
 ### Einstellung `theme `
 Alle Einstellungen des Themes können mit der Einstellung `theme` überschrieben werden.
 
