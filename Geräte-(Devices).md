@@ -2007,8 +2007,8 @@ Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (a
 | *`primaryStateKey`* | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | *ein Eintrag aus `states`* |
 | *`secondaryStateKey`* | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | *ein Eintrag aus `states`* |
 | *`sort`* | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | *numerischer Wert* |
-| *`state`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-styles) | - |
-| *`style`* | siehe [Abschnitt `Individualisierung der Styles`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
+| *`state`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
+| *`style`* | siehe [Abschnitt `Individualisierung der Styles`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-styles) | - |
 | *`unit`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
 | *`value`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
 
