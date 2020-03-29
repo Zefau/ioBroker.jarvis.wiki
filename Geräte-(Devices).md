@@ -2001,16 +2001,16 @@ Die globalen Anzeige-Konfiguration für jarvis sieht die folgenden Felder vor (a
 | *`divider`* | Fügt einen Trennstrich vor (`before`) oder nach (`after`) dem Gerät ein (abhängig des Moduls). | `before` (Standard) oder `after` |
 | **`group`** | Mit der Gruppe können mehrere Geräte zusammengefasst / gruppiert angezeigt werden. [Dieses Beispiel](https://github.com/Zefau/ioBroker.jarvis/blob/master/jarvis/documentation/Modules/StateList1.png) zeigt eine Gruppe mit 4 Geräten. | *beliebiger Name / Wert* |
 | *`hiddenStates`* | Liste mit States, die von jarvis zwar geladen, aber nicht angezeigt werden. | - |
-| *`icon`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`icon`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
 | *`ignoredStates`* | Liste mit States, die von jarvis ignoriert (und damit nicht geladen) werden. | - |
 | *`label`* | alternativer Bezeichner des Geräts als Anzeige-Name | - |
 | *`primaryStateKey`* | Dieses Feld dient dem Überschreiben des primären States mit einem anderen State. | *ein Eintrag aus `states`* |
 | *`secondaryStateKey`* | Dieses Feld dient dem Überschreiben des sekundären States mit einem anderen State. | *ein Eintrag aus `states`* |
 | *`sort`* | Sortierung des Geräts bezogen auf die Position innerhalb der Gruppe (`group`). | *numerischer Wert* |
-| *`state`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
-| *`style`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
-| *`unit`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
-| *`value`* | siehe [Abschnitt `Felder zur Individualisierung`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#felder-zur-individualisierung) | - |
+| *`state`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-styles) | - |
+| *`style`* | siehe [Abschnitt `Individualisierung der Styles`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
+| *`unit`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
+| *`value`* | siehe [Abschnitt `Individualisierung der Werte`](https://github.com/Zefau/ioBroker.jarvis/wiki/Ger%C3%A4te-(Devices)#individualisierung-der-werte) | - |
 
 
 #### Individualisierung der Werte
