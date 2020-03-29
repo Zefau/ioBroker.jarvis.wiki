@@ -1,11 +1,13 @@
 ## Getting started
 Über das Zahnrad-Icon (über die Topbar rechts oben) können die Geräte, die Einstellungen und das Layout gepflegt werden:
 
+
+
 ### Geräte (Devices)
-![image](https://user-images.githubusercontent.com/14368811/77833036-a21be380-713a-11ea-8c31-fb63ad2bb70a.png)
+![Geräte](https://user-images.githubusercontent.com/14368811/77833036-a21be380-713a-11ea-8c31-fb63ad2bb70a.png) 
 
 ### Layout
-![image](https://user-images.githubusercontent.com/14368811/77833059-b9f36780-713a-11ea-8184-03e322cd7a29.png)
+![Layout](https://user-images.githubusercontent.com/14368811/77833059-b9f36780-713a-11ea-8184-03e322cd7a29.png)
 
 ### Einstellungen (Settings)
-![image](https://user-images.githubusercontent.com/14368811/77833073-d1325500-713a-11ea-82a5-ddfa154b2ba9.png)
+![Einstellungen](https://user-images.githubusercontent.com/14368811/77833073-d1325500-713a-11ea-82a5-ddfa154b2ba9.png)
