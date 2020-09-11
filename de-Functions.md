@@ -35,6 +35,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "pan-vertical",
    "false": "dots-vertical"
 }</pre></td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>door</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -46,6 +47,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "false": "door-closed"
 }</pre></td><td>-</td></tr>
 <tr><td><pre>lock</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>heating</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -53,6 +55,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <tr><td><pre>setTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"thermometer-chevron-up"</pre></td><td>-</td></tr>
 <tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td>-</td><td>-</td></tr>
 <tr><td><pre>boost</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>light</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -88,6 +91,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <tr><td><pre>hex</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>location</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -105,12 +109,14 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "": "account-group-outline",
    "default": "account-group"
 }</pre></td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>user</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
 <tr><td><pre>location</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"account"</pre></td><td>-</td></tr>
 <tr><td><pre>battery</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>window</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -121,6 +127,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "window-open-variant",
    "false": "window-closed-variant"
 }</pre></td><td>-</td></tr>
+</table>
 
 <h3>Gewerk <code>_defaults</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
@@ -202,3 +209,4 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "false": "lan-connect"
 }</pre></td><td>-</td></tr>
 <tr><td><pre>wind</pre></td><td>-</td><td>-</td><td><pre lang="json">km/h</pre></td><td><pre lang="json">"weather-windy"</pre></td><td>-</td></tr>
+</table>
