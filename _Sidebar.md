@@ -1,4 +1,4 @@
 **Deutsch**
 * Geräte
 * Layout
-* Einstellungen
+* [Einstellungen](Einstellungen---allgemein)
