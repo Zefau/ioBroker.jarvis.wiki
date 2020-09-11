@@ -2,7 +2,7 @@
 
 Mithilfe der Einstellungen kann jarvis an die eigenen Bedürfnisse angepasst werden.
 
-Die meisten Einstellungen können direkt in jarvis vorgenommen werden. Wenige 
+Die meisten Einstellungen können direkt in jarvis vorgenommen werden. Besondere Einstellungen können manuell durchgeführt werden, siehe dazu [Experten-Einstellungen](#Experten-Einstellungen).
 
 
 ## Liste der möglichen Einstellungen
