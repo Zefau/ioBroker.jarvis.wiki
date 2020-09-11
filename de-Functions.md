@@ -16,14 +16,14 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 - [_defaults](#modul-_defaults)
 
 
-### Gewerk `blind`
+<h3>Gewerk <code>blind</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td><pre lang="json">{
+<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
    "default": "window-shutter-open",
    ">90": "window-shutter-open",
    "<=90": "window-shutter"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>level2</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td><pre lang="json">{
+<tr><td><pre>level2</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
    "default": "window-shutter-open",
    ">90": "window-shutter-open",
    "<=90": "window-shutter"
@@ -36,7 +36,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "false": "dots-vertical"
 }</pre></td><td>-</td></tr>
 
-### Gewerk `door`
+<h3>Gewerk <code>door</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>open</pre></td><td>-</td><td><pre lang="json">{
    "true": "door#open#true",
@@ -47,14 +47,14 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 }</pre></td><td>-</td></tr>
 <tr><td><pre>lock</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 
-### Gewerk `heating`
+<h3>Gewerk <code>heating</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">"°C"</pre></td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
-<tr><td><pre>setTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">"°C"</pre></td><td><pre lang="json">"thermometer-chevron-up"</pre></td><td>-</td></tr>
-<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td>-</td><td>-</td></tr>
+<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
+<tr><td><pre>setTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"thermometer-chevron-up"</pre></td><td>-</td></tr>
+<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td>-</td><td>-</td></tr>
 <tr><td><pre>boost</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
 
-### Gewerk `light`
+<h3>Gewerk <code>light</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>power</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "true": "lightbulb-on",
@@ -66,17 +66,17 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    }
 }</pre></td><td><pre lang="json">{
    "0": "light#level#off"
-}</pre></td><td><pre lang="json">"val => val > 0 ?  % : null"</pre></td><td><pre lang="json">{
+}</pre></td><td><pre lang="json">val => val > 0 ? \ %\ : null</pre></td><td><pre lang="json">{
    "0": "lightbulb-off-outline",
    "default": "lightbulb-on"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>ct</pre></td><td>-</td><td>-</td><td><pre lang="json">"°K"</pre></td><td><pre lang="json">{
+<tr><td><pre>ct</pre></td><td>-</td><td>-</td><td><pre lang="json">°K</pre></td><td><pre lang="json">{
    "default": "thermometer"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>colorTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">"°K"</pre></td><td><pre lang="json">{
+<tr><td><pre>colorTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°K</pre></td><td><pre lang="json">{
    "default": "thermometer"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>hue</pre></td><td>-</td><td>-</td><td><pre lang="json">"°"</pre></td><td><pre lang="json">{
+<tr><td><pre>hue</pre></td><td>-</td><td>-</td><td><pre lang="json">°</pre></td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
 <tr><td><pre>rgb</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
@@ -89,7 +89,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "default": "palette"
 }</pre></td><td>-</td></tr>
 
-### Gewerk `location`
+<h3>Gewerk <code>location</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
 <tr><td><pre>presence</pre></td><td>-</td><td><pre lang="json">{
@@ -106,13 +106,13 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "default": "account-group"
 }</pre></td><td>-</td></tr>
 
-### Gewerk `user`
+<h3>Gewerk <code>user</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
 <tr><td><pre>location</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"account"</pre></td><td>-</td></tr>
 <tr><td><pre>battery</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 
-### Gewerk `window`
+<h3>Gewerk <code>window</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>open</pre></td><td>-</td><td><pre lang="json">{
    "true": "window#open#true",
@@ -122,7 +122,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "false": "window-closed-variant"
 }</pre></td><td>-</td></tr>
 
-### Gewerk `_defaults`
+<h3>Gewerk <code>_defaults</code></h3>
 <table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><pre>_any</pre></td><td><pre lang="json">{
    "true": {
@@ -136,7 +136,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "on",
    "false": "off"
 }</pre></td><td>-</td><td>-</td><td>-</td></tr>
-<tr><td><pre>battery</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td><pre lang="json">{
+<tr><td><pre>battery</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
    ">80": "battery-high",
    "<=80": "battery-medium",
    "<=30": "battery-low",
@@ -150,8 +150,8 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "door-open",
    "false": "door-closed"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td><pre lang="json">"water-percent"</pre></td><td>-</td></tr>
-<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">"%"</pre></td><td>-</td><td>-</td></tr>
+<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">"water-percent"</pre></td><td>-</td></tr>
+<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td>-</td><td>-</td></tr>
 <tr><td><pre>lowBattery</pre></td><td><pre lang="json">{
    "true": {
       "color": "#900",
@@ -184,7 +184,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "lan-connect",
    "false": "lan-disconnect"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">"°C"</pre></td><td><pre lang="json">"thermometer"</pre></td><td>-</td></tr>
+<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"thermometer"</pre></td><td>-</td></tr>
 <tr><td><pre>trigger</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power"</pre></td><td>-</td></tr>
 <tr><td><pre>unreach</pre></td><td><pre lang="json">{
    "true": {
@@ -201,4 +201,4 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "lan-disconnect",
    "false": "lan-connect"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>wind</pre></td><td>-</td><td>-</td><td><pre lang="json">"km/h"</pre></td><td><pre lang="json">"weather-windy"</pre></td><td>-</td></tr>
+<tr><td><pre>wind</pre></td><td>-</td><td>-</td><td><pre lang="json">km/h</pre></td><td><pre lang="json">"weather-windy"</pre></td><td>-</td></tr>
