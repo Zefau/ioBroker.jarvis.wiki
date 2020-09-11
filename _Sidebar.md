@@ -1,6 +1,6 @@
 **Deutsch**
-* [Geräte](Devices)
-* [Layout](Layout)
-  * [Module](Modules)
-  * [Gewerke](Functions)
-* [Einstellungen](Settings)
+* [Geräte](de-Devices)
+* [Layout](de-Layout)
+  * [Module](de-Modules)
+  * [Gewerke](de-Functions)
+* [Einstellungen](de-Settings)
