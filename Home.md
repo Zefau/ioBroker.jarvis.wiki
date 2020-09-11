@@ -1,12 +1,12 @@
 Über das Zahnrad-Icon (über die Topbar rechts oben) können die Geräte, die Einstellungen und das Layout gepflegt werden: 
 
-![Konfiguration](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/Screenshots/Config.PNG)
+![Konfiguration](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Settings-Button.png)
 
-### Geräte (Devices)
-![Geräte](https://user-images.githubusercontent.com/14368811/77833036-a21be380-713a-11ea-8c31-fb63ad2bb70a.png)
+### Geräte
+![Geräte](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Devices.png)
 
 ### Layout
-![Layout](https://user-images.githubusercontent.com/14368811/77833059-b9f36780-713a-11ea-8184-03e322cd7a29.png)
+![Layout](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Layout.png)
 
-### Einstellungen (Settings)
-![Einstellungen](https://user-images.githubusercontent.com/14368811/77833073-d1325500-713a-11ea-82a5-ddfa154b2ba9.png)
+### Einstellungen
+![Einstellungen](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Settings.png)
