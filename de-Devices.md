@@ -23,3 +23,15 @@ Die Gerätekonfiguration kann in den jarvis Einstellungen je Gerät vorgenommen 
 | Datenpunkt (Trigger) (`action`) | Datenpunkt der zum Schalten getriggert wird | text |
 | Icon (`icon`) | [Material Icon (klick zur Ansicht aller Icons)](https://materialdesignicons.com/) | json |
 | Icon Stil (`iconStyle`) | Stil des Icons (im JSON Format) | json |
+
+
+### Beispielkonfigurationen
+
+### Gewerk `blind`
+#### Shelly
+- `level`
+  - State: `.Shutter.Position`
+  - Aaction: `.Shutter.Position`
+- `activity`
+  - State: `.Shutter.state`
+  - Aaction: `.Shutter.Pause`

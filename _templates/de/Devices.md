@@ -14,3 +14,15 @@ Die Gerätekonfiguration kann in den jarvis Einstellungen je Gerät vorgenommen 
 ### Konfiguration der Datenpunkte / States
 
 {DEVICE_STATES_CONFIG}
+
+
+### Beispielkonfigurationen
+
+### Gewerk `blind`
+#### Shelly
+- `level`
+  - State: `.Shutter.Position`
+  - Aaction: `.Shutter.Position`
+- `activity`
+  - State: `.Shutter.state`
+  - Aaction: `.Shutter.Pause`
