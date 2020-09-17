@@ -11,5 +11,5 @@ siehe [Beschreibung für Layout](./de-Layout).
 ![Layout](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Layout.png)
 
 ### Einstellungen
-siehe [Beschreibung für Einstellungen](./de-Einstellungen).
+siehe [Beschreibung für Einstellungen](./de-Settings).
 ![Einstellungen](https://raw.githubusercontent.com/Zefau/jarvis/master/documentation/wiki/xx-Home-Settings.png)
