@@ -16,11 +16,9 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 ## Liste der Module
 - [AdapterStatus](#modul-adapterstatus)
 - [Chart](#modul-chart)
-- [CustomHTML](#modul-customhtml)
 - [DateTime](#modul-datetime)
 - [iFrame](#modul-iframe)
 - [Map](#modul-map)
-- [ScriptStatus](#modul-scriptstatus)
 - [StateList](#modul-statelist)
 - [StateListHorizontal](#modul-statelisthorizontal)
 
@@ -64,21 +62,6 @@ Stellt historische Werte (z.B. aus ioBroker.history) grafisch als Chart mittels 
 | `chartFilterTimeRangeValue` | Standard-Zeit des historischen Rückblicks  | Number | `1` |
 | `chartFilterTimeRangeUnit` | Standard-Einheit des historischen Rückblicks  | Select (`seconds`, `minutes`, `hours`, `days`, `weeks`, `months`, `years`) | `days` |
 | `liveUpdates` | Live-Aktualisierung  | Switch | `true` |
-
-
-***
-
-
-### Modul: CustomHTML
-#### Kurzbeschreibung
-Zeigt dynamische HTML Inhalte von Datenpunkten an.
-
-
-#### Beispiel Screenshots
-
-
-#### Konfiguration
-Keine Konfiguration
 
 
 ***
@@ -138,23 +121,9 @@ Zeigt eine Karte von OpenStreetMap.
 | - | - | - | - |
 | `defaultZoom` | initialer Zoom der Karte  | Number | `10` |
 | `defaultPosition` | initiale Koordinaten auf der Karte  | Text | - |
-| `tooltipDirection` | Richtung in die der Tooltip öffnet  | Select (`auto`, `center`, `top`, `left`, `right`, `bottom`) | - |
+| `tooltipDirection` | Richtung in die der Tooltip öffnet  | Select (`auto`, `center`, `top`, `left`, `right`, `bottom`) | `bottom` |
 | `tooltipPermanent` | Permanenter Tooltip  | Switch | `true` |
-
-
-***
-
-
-### Modul: ScriptStatus
-#### Kurzbeschreibung
-Zeigt Inhalte anderer Seiten in einem iFrame an.
-
-
-#### Beispiel Screenshots
-
-
-#### Konfiguration
-Keine Konfiguration
+| `height` | Höhe der Karte  | Number | `500` |
 
 
 ***

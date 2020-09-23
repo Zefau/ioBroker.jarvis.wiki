@@ -1,137 +1,368 @@
-## Gewerke
+# Gewerke
 
 Die Gewerke definierten den Typs eines Geräts, z. B. Licht oder Heizung. 
 
 Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfiguriert werden. Die Gewerke liefern hierzu bestimmte Voreinstellungen als Grundlage (die jedoch überschrieben werden können).
 
-
-## Übersicht der Gewerke
-- [blind](#modul-blind)
-- [door](#modul-door)
-- [heating](#modul-heating)
-- [light](#modul-light)
-- [location](#modul-location)
-- [user](#modul-user)
-- [window](#modul-window)
-- [_defaults](#modul-_defaults)
+*Hinweis*: Die Spalten der unten dargestellten Tabellen sind unter [Geräte](./de-Devices#konfiguration-der-datenpunkte--states) erläutert.
 
 
-<h3>Gewerk <code>blind</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
+# Übersicht der Gewerke
+- [Rollladen / Jalousie](#gewerk-rollladen--jalousie-blind)
+- [Tür](#gewerk-tür-door)
+- [Heizung](#gewerk-heizung-heating)
+- [Licht](#gewerk-licht-light)
+- [Ort](#gewerk-ort-location)
+- [Benutzer](#gewerk-benutzer-user)
+- [Fenster](#gewerk-fenster-window)
+- [Sonstige](#gewerk-sonstige-_defaults)
+
+
+<h2>Gewerk Rollladen / Jalousie (<code>blind</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>level</code></td><td>-</td><td>-</td><td><code>%</code></td><td><pre lang="json">{
    "default": "window-shutter-open",
    ">90": "window-shutter-open",
    "<=90": "window-shutter"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>level2</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
+<tr><td><code>level2</code></td><td>-</td><td>-</td><td><code>%</code></td><td><pre lang="json">{
    "default": "window-shutter-open",
    ">90": "window-shutter-open",
    "<=90": "window-shutter"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>activity</pre></td><td>-</td><td><pre lang="json">{
-   "true": "blind#activity#true",
-   "false": "blind#activity#false"
+<tr><td><code>activity</code></td><td>-</td><td><pre lang="json">{
+   "true": "in Bewegung",
+   "false": "keine"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "pan-vertical",
    "false": "dots-vertical"
 }</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>HmIP-BROLL</h5>
+<ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.3.LEVEL</code></li>
+<li>action: <code>.4.LEVEL</code></li>
+</ul>
+<li><code>level2</code>
+<ul>
+<li>state: <code>.3.LEVEL2</code></li>
+<li>action: <code>.4.LEVEL2</code></li>
+</ul>
+<li><code>activity</code>
+<ul>
+<li>state: <code>.3.ACTIVITY_STATE</code></li>
+<li>action: <code>.4.STOP</code></li>
+</ul>
+</ul>
+<h5>HM-LC-Bl1-FM</h5>
+<ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.1.LEVEL</code></li>
+<li>action: <code>.1.LEVEL</code></li>
+</ul>
+<li><code>activity</code>
+<ul>
+<li>state: <code>.1.WORKING</code></li>
+<li>action: <code>.1.STOP</code></li>
+</ul>
+</ul>
+<h5>HM-LC-Bl1PBU-FM</h5>
+<ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.1.LEVEL</code></li>
+<li>action: <code>.1.LEVEL</code></li>
+</ul>
+<li><code>activity</code>
+<ul>
+<li>state: <code>.1.WORKING</code></li>
+<li>action: <code>.1.STOP</code></li>
+</ul>
+</ul>
+<h4>Adapter shelly</h4>
+<ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.Shutter.Position</code></li>
+<li>action: <code>.Shutter.Position</code></li>
+</ul>
+<li><code>activity</code>
+<ul>
+<li>state: <code>.Shutter.state</code></li>
+<li>action: <code>.Shutter.Pause</code></li>
+</ul>
+</ul>
 
-<h3>Gewerk <code>door</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>open</pre></td><td>-</td><td><pre lang="json">{
-   "true": "door#open#true",
-   "false": "door#open#false"
+<h2>Gewerk Tür (<code>door</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>open</code></td><td>-</td><td><pre lang="json">{
+   "true": "offen",
+   "false": "geschlossen"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "door-open",
    "false": "door-closed"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>lock</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td><code>lock</code></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
-<h3>Gewerk <code>heating</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
-<tr><td><pre>setTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"thermometer-chevron-up"</pre></td><td>-</td></tr>
-<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td>-</td><td>-</td></tr>
-<tr><td><pre>boost</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
+<h2>Gewerk Heizung (<code>heating</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>temperature</code></td><td>-</td><td>-</td><td><code>°C</code></td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
+<tr><td><code>settemperature</code></td><td>-</td><td>-</td><td><code>°C</code></td><td><pre lang="json">"thermometer-chevron-up"</pre></td><td>-</td></tr>
+<tr><td><code>humidity</code></td><td>-</td><td>-</td><td><code>%</code></td><td>-</td><td>-</td></tr>
+<tr><td><code>boost</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"radiator"</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>HmIP-BWTH</h5>
+<ul>
+<li><code>temperature</code>
+<ul>
+<li>state: <code>.1.ACTUAL_TEMPERATURE</code></li>
+</ul>
+<li><code>setTemperature</code>
+<ul>
+<li>state: <code>.1.SET_POINT_TEMPERATURE</code></li>
+<li>action: <code>.1.SET_POINT_TEMPERATURE</code></li>
+</ul>
+<li><code>humidity</code>
+<ul>
+<li>state: <code>.1.HUMIDITY</code></li>
+</ul>
+<li><code>boost</code>
+<ul>
+<li>state: <code>.1.BOOST_MODE</code></li>
+<li>action: <code>.1.BOOST_MODE</code></li>
+</ul>
+</ul>
+<h5>HM-CC-RT-DN</h5>
+<ul>
+<li><code>temperature</code>
+<ul>
+<li>state: <code>.4.ACTUAL_TEMPERATURE</code></li>
+</ul>
+<li><code>setTemperature</code>
+<ul>
+<li>state: <code>.4.SET_TEMPERATURE</code></li>
+<li>action: <code>.4.SET_TEMPERATURE</code></li>
+</ul>
+<li><code>boost</code>
+<ul>
+<li>state: <code>.4.BOOST_MODE</code></li>
+<li>action: <code>.4.BOOST_MODE</code></li>
+</ul>
+</ul>
 
-<h3>Gewerk <code>light</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>power</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+<h2>Gewerk Licht (<code>light</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>on</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "true": "lightbulb-on",
    "false": "lightbulb-off-outline"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>level</pre></td><td><pre lang="json">{
+<tr><td><code>power</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+   "true": "lightbulb-on",
+   "false": "lightbulb-off-outline"
+}</pre></td><td>-</td></tr>
+<tr><td><code>dimmer</code></td><td><pre lang="json">{
    "0": {
       "color": "#999"
    }
 }</pre></td><td><pre lang="json">{
-   "0": "light#level#off"
-}</pre></td><td><pre lang="json">val => val > 0 ? \ %\ : null</pre></td><td><pre lang="json">{
+   "0": "ausgeschaltet"
+}</pre></td><td><code>val => val > 0 ? \ %\ : null</code></td><td><pre lang="json">{
    "0": "lightbulb-off-outline",
    "default": "lightbulb-on"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>ct</pre></td><td>-</td><td>-</td><td><pre lang="json">°K</pre></td><td><pre lang="json">{
+<tr><td><code>level</code></td><td><pre lang="json">{
+   "0": {
+      "color": "#999"
+   }
+}</pre></td><td><pre lang="json">{
+   "0": "ausgeschaltet"
+}</pre></td><td><code>val => val > 0 ? \ %\ : null</code></td><td><pre lang="json">{
+   "0": "lightbulb-off-outline",
+   "default": "lightbulb-on"
+}</pre></td><td>-</td></tr>
+<tr><td><code>ct</code></td><td>-</td><td>-</td><td><code>°K</code></td><td><pre lang="json">{
    "default": "thermometer"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>colorTemperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°K</pre></td><td><pre lang="json">{
+<tr><td><code>colortemperature</code></td><td>-</td><td>-</td><td><code>°K</code></td><td><pre lang="json">{
    "default": "thermometer"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>hue</pre></td><td>-</td><td>-</td><td><pre lang="json">°</pre></td><td><pre lang="json">{
+<tr><td><code>hue</code></td><td>-</td><td>-</td><td><code>°</code></td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>rgb</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+<tr><td><code>rgb</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>hsv</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+<tr><td><code>hsv</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>hex</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+<tr><td><code>hex</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
    "default": "palette"
 }</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter deconz</h4>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.on</code></li>
+<li>action: <code>.on</code></li>
+</ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.level</code></li>
+<li>action: <code>.level</code></li>
+</ul>
+<li><code>colorTemperature</code>
+<ul>
+<li>state: <code>.ct</code></li>
+<li>action: <code>.ct</code></li>
+</ul>
+<li><code>hue</code>
+<ul>
+<li>state: <code>.hue</code></li>
+<li>action: <code>.hue</code></li>
+</ul>
+</ul>
+<h4>Adapter hm-prc</h4>
+<h5>HmIP-BRC2</h5>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.3.STATE</code></li>
+<li>action: <code>.4.STATE</code></li>
+</ul>
+</ul>
+<h5>HmIP-BDT</h5>
+<ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.3.LEVEL</code></li>
+<li>action: <code>.4.LEVEL</code></li>
+</ul>
+</ul>
+<h5>HM-LC-Sw1PBU-FM</h5>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.1.STATE</code></li>
+<li>action: <code>.1.STATE</code></li>
+</ul>
+</ul>
+<h4>Adapter hue-extended</h4>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.action.on</code></li>
+<li>action: <code>.action.on</code></li>
+</ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.action.level</code></li>
+<li>action: <code>.action.level</code></li>
+</ul>
+<li><code>colorTemperature</code>
+<ul>
+<li>state: <code>.action.colorTemperature</code></li>
+<li>action: <code>.action.colorTemperature</code></li>
+</ul>
+<li><code>hue</code>
+<ul>
+<li>state: <code>.action.hue</code></li>
+<li>action: <code>.action.hue</code></li>
+</ul>
+</ul>
+<h4>Adapter hue</h4>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.on</code></li>
+<li>action: <code>.on</code></li>
+</ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.level</code></li>
+<li>action: <code>.level</code></li>
+</ul>
+<li><code>colorTemperature</code>
+<ul>
+<li>state: <code>.ct</code></li>
+<li>action: <code>.ct</code></li>
+</ul>
+<li><code>hue</code>
+<ul>
+<li>state: <code>.hue</code></li>
+<li>action: <code>.hue</code></li>
+</ul>
+</ul>
+<h4>Adapter shelly</h4>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.lights.Switch</code></li>
+<li>action: <code>.lights.Switch</code></li>
+</ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.lights.brightness</code></li>
+<li>action: <code>.lights.brightness</code></li>
+</ul>
+</ul>
 
-<h3>Gewerk <code>location</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
-<tr><td><pre>presence</pre></td><td>-</td><td><pre lang="json">{
-   "true": "location#presence#true",
-   "false": "location#presence#false"
+<h2>Gewerk Ort (<code>location</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>position</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
+<tr><td><code>presence</code></td><td>-</td><td><pre lang="json">{
+   "true": "anwesend",
+   "false": "abwesend"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "map-marker-radius",
    "false": "map-marker-remove-outline"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>users</pre></td><td>-</td><td><pre lang="json">{
-   "": "location#users#empty"
+<tr><td><code>users</code></td><td>-</td><td><pre lang="json">{
+   "": "niemand anwesend"
 }</pre></td><td>-</td><td><pre lang="json">{
    "": "account-group-outline",
    "default": "account-group"
 }</pre></td><td>-</td></tr>
 </table>
 
-<h3>Gewerk <code>user</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
-<tr><td><pre>location</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"account"</pre></td><td>-</td></tr>
-<tr><td><pre>battery</pre></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<h2>Gewerk Benutzer (<code>user</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>position</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
+<tr><td><code>location</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"account"</pre></td><td>-</td></tr>
+<tr><td><code>battery</code></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
-<h3>Gewerk <code>window</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>open</pre></td><td>-</td><td><pre lang="json">{
-   "true": "window#open#true",
-   "false": "window#open#false"
+<h2>Gewerk Fenster (<code>window</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>open</code></td><td>-</td><td><pre lang="json">{
+   "true": "offen",
+   "false": "geschlossen"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "window-open-variant",
    "false": "window-closed-variant"
 }</pre></td><td>-</td></tr>
 </table>
 
-<h3>Gewerk <code>_defaults</code></h3>
-<table><tr><th>Datenpunkt</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
-<tr><td><pre>_any</pre></td><td><pre lang="json">{
+<h2>Gewerk Sonstige (<code>_defaults</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>_any</code></td><td><pre lang="json">{
    "true": {
       "color": "#090",
       "fontWeight": "bold"
@@ -143,23 +374,23 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "true": "on",
    "false": "off"
 }</pre></td><td>-</td><td>-</td><td>-</td></tr>
-<tr><td><pre>battery</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">{
+<tr><td><code>battery</code></td><td>-</td><td>-</td><td><code>%</code></td><td><pre lang="json">{
    ">80": "battery-high",
    "<=80": "battery-medium",
    "<=30": "battery-low",
    "<=10": "battery-outline",
    "<=5": "battery-alert-variant-outline"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>door</pre></td><td>-</td><td><pre lang="json">{
+<tr><td><code>door</code></td><td>-</td><td><pre lang="json">{
    "true": "open",
    "false": "closed"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "door-open",
    "false": "door-closed"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>humidity</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td><pre lang="json">"water-percent"</pre></td><td>-</td></tr>
-<tr><td><pre>level</pre></td><td>-</td><td>-</td><td><pre lang="json">%</pre></td><td>-</td><td>-</td></tr>
-<tr><td><pre>lowBattery</pre></td><td><pre lang="json">{
+<tr><td><code>humidity</code></td><td>-</td><td>-</td><td><code>%</code></td><td><pre lang="json">"water-percent"</pre></td><td>-</td></tr>
+<tr><td><code>level</code></td><td>-</td><td>-</td><td><code>%</code></td><td>-</td><td>-</td></tr>
+<tr><td><code>lowbattery</code></td><td><pre lang="json">{
    "true": {
       "color": "#900",
       "fontWeight": "bold"
@@ -168,15 +399,15 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
       "color": "#999"
    }
 }</pre></td><td><pre lang="json">{
-   "true": "low",
-   "false": "full"
+   "true": "niedrig",
+   "false": "voll"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "battery-alert-variant-outline",
    "false": "battery-high"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>position</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
-<tr><td><pre>power</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power"</pre></td><td>-</td></tr>
-<tr><td><pre>reachable</pre></td><td><pre lang="json">{
+<tr><td><code>position</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"map-marker"</pre></td><td>-</td></tr>
+<tr><td><code>power</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power"</pre></td><td>-</td></tr>
+<tr><td><code>reachability</code></td><td><pre lang="json">{
    "true": {
       "color": "#090"
    },
@@ -185,15 +416,15 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
       "fontWeight": "bold"
    }
 }</pre></td><td><pre lang="json">{
-   "true": "reachable",
-   "false": "not reachable"
+   "true": "erreichbar",
+   "false": "nicht erreichbar"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "lan-connect",
    "false": "lan-disconnect"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>temperature</pre></td><td>-</td><td>-</td><td><pre lang="json">°C</pre></td><td><pre lang="json">"thermometer"</pre></td><td>-</td></tr>
-<tr><td><pre>trigger</pre></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power"</pre></td><td>-</td></tr>
-<tr><td><pre>unreach</pre></td><td><pre lang="json">{
+<tr><td><code>temperature</code></td><td>-</td><td>-</td><td><code>°C</code></td><td><pre lang="json">"thermometer"</pre></td><td>-</td></tr>
+<tr><td><code>trigger</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power"</pre></td><td>-</td></tr>
+<tr><td><code>unreach</code></td><td><pre lang="json">{
    "true": {
       "color": "#900",
       "fontWeight": "bold"
@@ -202,11 +433,11 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
       "color": "#090"
    }
 }</pre></td><td><pre lang="json">{
-   "true": "not reachable",
-   "false": "reachable"
+   "true": "nicht erreichbar",
+   "false": "erreichbar"
 }</pre></td><td>-</td><td><pre lang="json">{
    "true": "lan-disconnect",
    "false": "lan-connect"
 }</pre></td><td>-</td></tr>
-<tr><td><pre>wind</pre></td><td>-</td><td>-</td><td><pre lang="json">km/h</pre></td><td><pre lang="json">"weather-windy"</pre></td><td>-</td></tr>
+<tr><td><code>wind</code></td><td>-</td><td>-</td><td><code>km/h</code></td><td><pre lang="json">"weather-windy"</pre></td><td>-</td></tr>
 </table>
