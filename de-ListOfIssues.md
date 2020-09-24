@@ -4,7 +4,7 @@
 
 jarvis benötigt den Web-Adapter inkl. entweder integriertem Socket oder dediziertem socket.io Adapter.
 
-Die Option `Nur Web-Sockets` darf in keinem Fall aktiviert sein.
+**Die Optionen `Puffer` und `Nur Web-Sockets` dürfen in keinem Fall aktiviert sein!**
 
 #### Web-Adapter mit integriertem Socket (ohne socket.io Adapter)
 

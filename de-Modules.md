@@ -16,6 +16,7 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 ## Liste der Module
 - [AdapterStatus](#modul-adapterstatus)
 - [Chart](#modul-chart)
+- [CustomHTML](#modul-customhtml)
 - [DateTime](#modul-datetime)
 - [iFrame](#modul-iframe)
 - [Map](#modul-map)
@@ -62,6 +63,21 @@ Stellt historische Werte (z.B. aus ioBroker.history) grafisch als Chart mittels 
 | `chartFilterTimeRangeValue` | Standard-Zeit des historischen Rückblicks  | Number | `1` |
 | `chartFilterTimeRangeUnit` | Standard-Einheit des historischen Rückblicks  | Select (`seconds`, `minutes`, `hours`, `days`, `weeks`, `months`, `years`) | `days` |
 | `liveUpdates` | Live-Aktualisierung  | Switch | `true` |
+
+
+***
+
+
+### Modul: CustomHTML
+#### Kurzbeschreibung
+Zeigt dynamische HTML Inhalte von Datenpunkten an.
+
+
+#### Beispiel Screenshots
+
+
+#### Konfiguration
+Keine Konfiguration
 
 
 ***
