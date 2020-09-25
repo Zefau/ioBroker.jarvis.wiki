@@ -18,6 +18,7 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 - [Chart](#modul-chart)
 - [CustomHTML](#modul-customhtml)
 - [DateTime](#modul-datetime)
+- [DisplayImage](#modul-displayimage)
 - [iFrame](#modul-iframe)
 - [Map](#modul-map)
 - [StateList](#modul-statelist)
@@ -104,6 +105,25 @@ Das Modul dient der Anzeige des aktuellen Datums und Zeit.
 ***
 
 
+### Modul: DisplayImage
+#### Kurzbeschreibung
+Zeigt ein Bild aus einer URL oder einem base64-Wert an.
+
+
+#### Beispiel Screenshots
+
+
+#### Konfiguration
+| Parameter | Beschreibung | Typ | Standard |
+| - | - | - | - |
+| ***`url`*** | Datenpunkt, URL oder Base64-Wert des Bilds  | Text | `http://` |
+| `height` | Höhe des Bilds Fensters  | Text | `100%` |
+| `width` | Breite des Bilds Fensters  | Text | `100%` |
+
+
+***
+
+
 ### Modul: iFrame
 #### Kurzbeschreibung
 Zeigt Inhalte anderer Seiten in einem iFrame an.
@@ -117,6 +137,7 @@ Zeigt Inhalte anderer Seiten in einem iFrame an.
 | - | - | - | - |
 | ***`url`*** | URL, die zu laden / anzuzeigen ist  | Text | `http://` |
 | `height` | Höhe des iFrame Fensters  | Text | `100%` |
+| `width` | Breite des iFrame Fensters  | Text | `100%` |
 
 
 ***

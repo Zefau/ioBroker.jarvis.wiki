@@ -20,6 +20,7 @@ Die meisten Einstellungen können direkt in jarvis vorgenommen werden. Besondere
 | `themeColorPrimary` | Primäre Farbe des Themes | [Der Farbwert kann ein Wert aus der Farbpalette in der Form `HUE\|SHADE` (z. B. `blue\|700`) sein. Alternativ kann ein Hex oder RGB angegeben werden.](https://material-ui.com/customization/color/#color-palette) | Text | `blue\|700` |
 | `themeColorSecondary` | Sekundäre Farbe des Themes | [Der Farbwert kann ein Wert aus der Farbpalette in der Form `HUE\|SHADE` (z. B. `pink\|500`) sein. Alternativ kann ein Hex oder RGB angegeben werden.](https://material-ui.com/customization/color/#color-palette) | Text | `pink\|500` |
 | `defaultBoxIcon` | Standard Widget-Box Icon | - | Text | `home` |
+| `hideTopBarIconTitle` | Icon und Titel der TopBar ausblenden | - | Switch | - |
 
 
 ## Experten-Einstellungen
