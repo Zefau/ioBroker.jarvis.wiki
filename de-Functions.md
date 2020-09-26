@@ -341,6 +341,29 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.lights.brightness</code></li>
 </ul>
 </ul>
+<h4>Adapter zigbee</h4>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.state</code></li>
+<li>action: <code>.state</code></li>
+</ul>
+<li><code>level</code>
+<ul>
+<li>state: <code>.brightness</code></li>
+<li>action: <code>.brightness</code></li>
+</ul>
+<li><code>colorTemperature</code>
+<ul>
+<li>state: <code>.colortemp</code></li>
+<li>action: <code>.colortemp</code></li>
+</ul>
+<li><code>rgb</code>
+<ul>
+<li>state: <code>.color</code></li>
+<li>action: <code>.color</code></li>
+</ul>
+</ul>
 
 <h2>Gewerk Ort (<code>location</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>
