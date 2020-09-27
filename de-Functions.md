@@ -14,8 +14,11 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 - [Heizung](#gewerk-heizung-heating)
 - [Licht](#gewerk-licht-light)
 - [Ort](#gewerk-ort-location)
+- [Bewegungs-/Präsenzmelder](#gewerk-bewegungs-präsenzmelder-motion)
 - [Rasenmäher-Roboter](#gewerk-rasenmäher-roboter-mower)
+- [Sensor](#gewerk-sensor-sensor)
 - [Server](#gewerk-server-server)
+- [Rauchmelder](#gewerk-rauchmelder-smoke)
 - [Steckdose](#gewerk-steckdose-socket)
 - [Lautsprecher](#gewerk-lautsprecher-speaker)
 - [Fernseher](#gewerk-fernseher-tv)
@@ -50,7 +53,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 </table>
 <h3>Beispielkonfiguration</h3>
 <h4>Adapter hm-prc</h4>
-<h5>HmIP-BROLL</h5>
+<h5>hmip-broll</h5>
 <ul>
 <li><code>level</code>
 <ul>
@@ -68,7 +71,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.4.STOP</code></li>
 </ul>
 </ul>
-<h5>HM-LC-Bl1-FM</h5>
+<h5>hm-lc-bl1-fm</h5>
 <ul>
 <li><code>level</code>
 <ul>
@@ -81,7 +84,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.1.STOP</code></li>
 </ul>
 </ul>
-<h5>HM-LC-Bl1PBU-FM</h5>
+<h5>hm-lc-bl1pbu-fm</h5>
 <ul>
 <li><code>level</code>
 <ul>
@@ -143,7 +146,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 </table>
 <h3>Beispielkonfiguration</h3>
 <h4>Adapter hm-prc</h4>
-<h5>HmIP-BWTH</h5>
+<h5>hmip-bwth</h5>
 <ul>
 <li><code>temperature</code>
 <ul>
@@ -164,7 +167,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.1.BOOST_MODE</code></li>
 </ul>
 </ul>
-<h5>HM-CC-RT-DN</h5>
+<h5>hm-cc-rt-dn</h5>
 <ul>
 <li><code>temperature</code>
 <ul>
@@ -258,7 +261,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 </ul>
 </ul>
 <h4>Adapter hm-prc</h4>
-<h5>HmIP-BRC2</h5>
+<h5>hmip-brc2</h5>
 <ul>
 <li><code>power</code>
 <ul>
@@ -266,7 +269,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.4.STATE</code></li>
 </ul>
 </ul>
-<h5>HmIP-BDT</h5>
+<h5>hmip-bdt</h5>
 <ul>
 <li><code>level</code>
 <ul>
@@ -274,7 +277,7 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.4.LEVEL</code></li>
 </ul>
 </ul>
-<h5>HM-LC-Sw1PBU-FM</h5>
+<h5>hm-lc-sw1pbu-fm</h5>
 <ul>
 <li><code>power</code>
 <ul>
@@ -385,10 +388,91 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 }</pre></td><td>-</td></tr>
 </table>
 
+<h2>Gewerk Bewegungs-/Präsenzmelder (<code>motion</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"motion-sensor"</pre></td><td>-</td></tr>
+<tr><td><code>motion</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+   "true": "motion-sensor",
+   "false": "motion-sensor-off"
+}</pre></td><td>-</td></tr>
+<tr><td><code>presence</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+   "true": "motion-sensor",
+   "false": "motion-sensor-off"
+}</pre></td><td>-</td></tr>
+</table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>hmip-smi55</h5>
+<ul>
+<li><code>motion</code>
+<ul>
+<li>state: <code>.1.MOTION</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+</ul>
+<h5>hmip-smi</h5>
+<ul>
+<li><code>motion</code>
+<ul>
+<li>state: <code>.1.MOTION</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+</ul>
+<h5>hmip-smo-a</h5>
+<ul>
+<li><code>motion</code>
+<ul>
+<li>state: <code>.1.MOTION</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+</ul>
+<h5>hmip-sam</h5>
+<ul>
+<li><code>motion</code>
+<ul>
+<li>state: <code>.1.MOTION</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+</ul>
+<h5>hmip-spi</h5>
+<ul>
+<li><code>presence</code>
+<ul>
+<li>state: <code>.1.PRESENCE_DETECTION_STATE</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+</ul>
+
 <h2>Gewerk Rasenmäher-Roboter (<code>mower</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>
 <table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"robot-mower"</pre></td><td>-</td></tr>
+</table>
+
+<h2>Gewerk Sensor (<code>sensor</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"mdi-thermometer"</pre></td><td>-</td></tr>
+<tr><td><code>temperature</code></td><td>-</td><td>-</td><td><code>°C</code></td><td><pre lang="json">"mdi-thermometer"</pre></td><td>-</td></tr>
+<tr><td><code>humidity</code></td><td>-</td><td>-</td><td><code>%</code></td><td>-</td><td>-</td></tr>
+<tr><td><code>illumination</code></td><td>-</td><td>-</td><td><code>lux</code></td><td><pre lang="json">"mdi-brightness-7"</pre></td><td>-</td></tr>
+<tr><td><code>pressure</code></td><td>-</td><td>-</td><td><code>hPa</code></td><td><pre lang="json">"mdi-air-purifier"</pre></td><td>-</td></tr>
 </table>
 
 <h2>Gewerk Server (<code>server</code>)</h2>
@@ -401,11 +485,49 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 }</pre></td><td>-</td></tr>
 </table>
 
+<h2>Gewerk Rauchmelder (<code>smoke</code>)</h2>
+<h3>vordefinierte Datenpunkte</h3>
+<table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
+<tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"mdi-smoke-detector"</pre></td><td>-</td></tr>
+<tr><td><code>alarm</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">{
+   "true": "mdi-alarm-light",
+   "false": "mdi-alarm-light-outline"
+}</pre></td><td>-</td></tr>
+</table>
+
 <h2>Gewerk Steckdose (<code>socket</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>
 <table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"power-socket-eu"</pre></td><td>-</td></tr>
+<tr><td><code>consumption</code></td><td>-</td><td>-</td><td><code>W</code></td><td><pre lang="json">{
+   "default": "mdi-power-plug-off-outline",
+   ">0": "mdi-power-plug"
+}</pre></td><td>-</td></tr>
+<tr><td><code>meter</code></td><td>-</td><td>-</td><td><code>W</code></td><td><pre lang="json">{
+   "default": "mdi-power-plug-off-outline",
+   ">0": "mdi-power-plug"
+}</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>hmip-ps</h5>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.3.STATE</code></li>
+</ul>
+</ul>
+<h5>hmip-psm</h5>
+<ul>
+<li><code>power</code>
+<ul>
+<li>state: <code>.3.STATE</code></li>
+</ul>
+<li><code>meter</code>
+<ul>
+<li>state: <code>.6.POWER</code></li>
+</ul>
+</ul>
 
 <h2>Gewerk Lautsprecher (<code>speaker</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>
@@ -442,7 +564,37 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <h3>vordefinierte Datenpunkte</h3>
 <table><tr><th>Datenpunkt Bezeichner</th><th>Datenpunkt Stil</th><th>Anzeige</th><th>Einheit</th><th>Icon</th><th>Icon Stil</th></tr>
 <tr><td><code>_any</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"weather-partly-snowy-rainy"</pre></td><td>-</td></tr>
+<tr><td><code>humidity</code></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td><code>wind</code></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td><code>temperature</code></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td><code>illumination</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"mdi-brightness-7"</pre></td><td>-</td></tr>
+<tr><td><code>sunshineduration</code></td><td>-</td><td>-</td><td>-</td><td><pre lang="json">"mdi-weather-sunny"</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>hmip-swo-b</h5>
+<ul>
+<li><code>humidity</code>
+<ul>
+<li>state: <code>.1.HUMIDITY</code></li>
+</ul>
+<li><code>wind</code>
+<ul>
+<li>state: <code>.1.WIND_SPEED</code></li>
+</ul>
+<li><code>temperature</code>
+<ul>
+<li>state: <code>.1.ACTUAL_TEMPERATURE</code></li>
+</ul>
+<li><code>illumination</code>
+<ul>
+<li>state: <code>.1.ILLUMINATION</code></li>
+</ul>
+<li><code>sunshineduration</code>
+<ul>
+<li>state: <code>.1.SUNSHINEDURATION</code></li>
+</ul>
+</ul>
 
 <h2>Gewerk Fenster (<code>window</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>
@@ -456,6 +608,38 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
    "false": "window-closed-variant"
 }</pre></td><td>-</td></tr>
 </table>
+<h3>Beispielkonfiguration</h3>
+<h4>Adapter hm-prc</h4>
+<h5>hmip-swdo</h5>
+<ul>
+<li><code>open</code>
+<ul>
+<li>state: <code>.1.STATE</code></li>
+<li>display: <code>[object Object]</code></li>
+</ul>
+</ul>
+<h5>hmip-srh</h5>
+<ul>
+<li><code>open</code>
+<ul>
+<li>state: <code>.1.STATE</code></li>
+<li>display: <code>[object Object]</code></li>
+</ul>
+</ul>
+<h5>hm-sec-sco</h5>
+<ul>
+<li><code>open</code>
+<ul>
+<li>state: <code>.1.STATE</code></li>
+</ul>
+</ul>
+<h5>hm-sec-sc-2</h5>
+<ul>
+<li><code>open</code>
+<ul>
+<li>state: <code>.1.STATE</code></li>
+</ul>
+</ul>
 
 <h2>Gewerk Sonstige (<code>_defaults</code>)</h2>
 <h3>vordefinierte Datenpunkte</h3>

@@ -10,7 +10,7 @@ Die meisten Einstellungen können direkt in jarvis vorgenommen werden. Besondere
 ### Seiteneinstellungen
 | Parameter | Beschreibung | Information | Typ | Standard |
 | - | - | - | - | - |
-| `language` | Spracheinstellung von jarvis | - | Select (`de-DE`, `en-GB`) | `() => i18n.getLanguage(true)` |
+| `language` | Spracheinstellung von jarvis | - | Select (`de-DE,_translated`, `en-GB,_translated`) | `() => i18n.getLanguage(true)` |
 | `pageFavicon` | Favicon im Browser | base64 Wert der Grafik | Text | - |
 | `pageTitle` | Titel im Browser | - | Text | `jarvis - just another remarkable vis` |
 
