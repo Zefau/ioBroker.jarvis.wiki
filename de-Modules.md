@@ -186,9 +186,7 @@ Zeigt eine Liste von States an.
 
 
 #### Konfiguration
-| Parameter | Beschreibung | Typ | Standard |
-| - | - | - | - |
-| `actions` | Buttons [ an \| aus ] für Gruppen einblenden  | Switch | `true` |
+Keine Konfiguration
 
 
 ***
