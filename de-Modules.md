@@ -23,6 +23,7 @@ Jedes Modul, dass in einem Widget (einer Box) angezeigt wird (und damit nicht fu
 - [Map](#modul-map)
 - [StateList](#modul-statelist)
 - [StateListHorizontal](#modul-statelisthorizontal)
+- [Weather](#modul-weather)
 
 
 ### Modul: AdapterStatus
@@ -204,6 +205,26 @@ Zeigt eine Liste von States (horizontal) an.
 
 #### Konfiguration
 Keine Konfiguration
+
+
+***
+
+
+### Modul: Weather
+#### Kurzbeschreibung
+Zeigt die Wetter-Vorschau an.
+
+
+#### Beispiel Screenshots
+
+
+#### Konfiguration
+| Parameter | Beschreibung | Typ | Standard |
+| - | - | - | - |
+| ***`apikey`*** | Dein API Schlüssel (affiliate_id) von www.daswetter.com  | Text | - |
+| ***`localid`*** | Der Ort (localid) für den das Wetter anzuzeigen ist  | Text | - |
+| `iconSetWeather` | config#Weather#iconSetWeather#label  | Select (`set1,_translated`, `set2,_translated`, `set3,_translated`, `set4,_translated`, `set5,_translated`, `set5-white,_translated`) | `set5` |
+| `iconSetWind` | config#Weather#iconSetWind#label  | Select (`set1,_translated`, `set2,_translated`, `set5-white,_translated`) | `set2` |
 
 
 ***

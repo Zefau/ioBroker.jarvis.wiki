@@ -167,6 +167,27 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <li>action: <code>.1.BOOST_MODE</code></li>
 </ul>
 </ul>
+<h5>hmip-wth-2</h5>
+<ul>
+<li><code>temperature</code>
+<ul>
+<li>state: <code>.1.ACTUAL_TEMPERATURE</code></li>
+</ul>
+<li><code>setTemperature</code>
+<ul>
+<li>state: <code>.1.SET_POINT_TEMPERATURE</code></li>
+<li>action: <code>.1.SET_POINT_TEMPERATURE</code></li>
+</ul>
+<li><code>humidity</code>
+<ul>
+<li>state: <code>.1.HUMIDITY</code></li>
+</ul>
+<li><code>boost</code>
+<ul>
+<li>state: <code>.1.BOOST_MODE</code></li>
+<li>action: <code>.1.BOOST_MODE</code></li>
+</ul>
+</ul>
 <h5>hm-cc-rt-dn</h5>
 <ul>
 <li><code>temperature</code>
@@ -407,11 +428,11 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 <ul>
 <li><code>motion</code>
 <ul>
-<li>state: <code>.1.MOTION</code></li>
+<li>state: <code>.3.MOTION</code></li>
 </ul>
 <li><code>illumination</code>
 <ul>
-<li>state: <code>.1.ILLUMINATION</code></li>
+<li>state: <code>.3.ILLUMINATION</code></li>
 </ul>
 </ul>
 <h5>hmip-smi</h5>
@@ -572,6 +593,17 @@ Grundsätzlich kann durch den Benutzer in Jarvis alles frei definiert und konfig
 </table>
 <h3>Beispielkonfiguration</h3>
 <h4>Adapter hm-prc</h4>
+<h5>hmip-stho-a</h5>
+<ul>
+<li><code>temperature</code>
+<ul>
+<li>state: <code>.1.ACTUAL_TEMPERATURE</code></li>
+</ul>
+<li><code>humidity</code>
+<ul>
+<li>state: <code>.1.HUMIDITY</code></li>
+</ul>
+</ul>
 <h5>hmip-swo-b</h5>
 <ul>
 <li><code>humidity</code>
