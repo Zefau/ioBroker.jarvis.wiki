@@ -4,11 +4,12 @@
 ## v3
 - Community von [@MCU](https://forum.iobroker.net/user/mcu): https://mcuiobroker.gitbook.io/jarvis-infos/
   - Einsteiger: https://mcuiobroker.gitbook.io/jarvis-infos/jarvis/v3-fuer-einsteiger
+  - Übersicht Videos:  https://mcuiobroker.gitbook.io/jarvis-infos/youtube-instagram#youtube-videos 
 
 - Wiki:         https://zefau.gitbook.io/jarvis-v3/ /* noch nicht vorhanden */
 - Forum:        https://forum.iobroker.net/topic/49776/jarvis-v3-0-0-just-another-remarkable-vis/
 - YouTube:      https://youtu.be/r8IFxrxQ8jQ
-- Übersicht Videos:  https://mcuiobroker.gitbook.io/jarvis-infos/youtube-instagram#youtube-videos 
+
 
 
 ## v2
