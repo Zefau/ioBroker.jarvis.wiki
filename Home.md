@@ -1,9 +1,13 @@
 ## v3.1
+- Community von [@MCU](https://forum.iobroker.net/user/mcu):
+  - Neuerungen in v3.1: https://mcuiobroker.gitbook.io/jarvis-infos/system-jarvis-neuigkeiten/aenderungen-in-v3.1.x
+  - Neuigkeiten in Doku: https://mcuiobroker.gitbook.io/jarvis-infos/aenderungsprotokoll 
+
 - Forum: https://forum.iobroker.net/topic/59201/jarvis-v3-1-0-beta-just-another-remarkable-vis
-- Neuerungen in v3.1: https://mcuiobroker.gitbook.io/jarvis-infos/system-jarvis-neuigkeiten/aenderungen-in-v3.1.x
+- Feature in v3.1: https://github.com/users/Zefau/projects/2/views/15
 
 ## v3
-- Community von [@MCU](https://forum.iobroker.net/user/mcu): https://mcuiobroker.gitbook.io/jarvis-infos/
+- Community von [@MCU](https://forum.iobroker.net/user/mcu): https://mcuiobroker.gitbook.io/jarvis-infos/jarvis-v3/besonderheiten-v3
   - Unterschiede zur v2: https://mcuiobroker.gitbook.io/jarvis-infos/jarvis-v3/v3-fuer-einsteiger/unterschiede-zur-v2
   - Einsteiger: https://mcuiobroker.gitbook.io/jarvis-infos/jarvis/v3-fuer-einsteiger
   - Übersicht Videos:  https://mcuiobroker.gitbook.io/jarvis-infos/youtube-instagram#youtube-videos
