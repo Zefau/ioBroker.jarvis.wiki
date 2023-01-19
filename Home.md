@@ -14,6 +14,8 @@
   - Installation v3: https://mcuiobroker.gitbook.io/jarvis-infos/jarvis-v3/v3-fuer-einsteiger/installation-jarvis-v3
   - Neuigkeiten: https://mcuiobroker.gitbook.io/jarvis-infos/aenderungsprotokoll 
 
+  - Fehler -> Lösungen: https://mcuiobroker.gitbook.io/jarvis-infos/jarvis-v3/besonderheiten-v3/fehler-hinweise-v3
+
 - Wiki:         https://zefau.gitbook.io/jarvis-v3/ /* noch nicht vorhanden */
 - Forum:        https://forum.iobroker.net/topic/49776/jarvis-v3-0-0-just-another-remarkable-vis/
 - YouTube:      https://youtu.be/r8IFxrxQ8jQ
