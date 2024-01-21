@@ -2,7 +2,8 @@
 - Community von [@MCU](https://forum.iobroker.net/user/mcu):
   - Neuerungen in v3.2: https://mcuiobroker.gitbook.io/jarvis-infos/system-jarvis-neuigkeiten/aenderungen-in-v3.2.x
 - Forum: https://forum.iobroker.net/topic/68566/jarvis-v3-2-x-just-another-remarkable-vis-alpha-testing
-- Feature in v3.2: later
+- Feature in v3.2: click on Symbol for v3.2 ![image](https://github.com/Zefau/ioBroker.jarvis/assets/84818934/9c0e61d0-7aff-4c4b-9f4a-bb7e278c5496)
+
 
 ## v3.1
 - Community von [@MCU](https://forum.iobroker.net/user/mcu):
