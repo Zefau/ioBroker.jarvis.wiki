@@ -11,7 +11,7 @@
   - Neuigkeiten in Doku: https://mcuiobroker.gitbook.io/jarvis-infos/aenderungsprotokoll 
 
 - Forum: https://forum.iobroker.net/topic/59201/jarvis-v3-1-0-beta-just-another-remarkable-vis
-- Feature in v3.1: https://github.com/users/Zefau/projects/2/views/15
+
 
 ## v3
 - Community von [@MCU](https://forum.iobroker.net/user/mcu): https://mcuiobroker.gitbook.io/jarvis-infos/jarvis-v3/besonderheiten-v3
