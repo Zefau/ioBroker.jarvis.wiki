@@ -1,4 +1,4 @@
-## v3.2 (noch ALPHA-Status)
+## v3.2 (noch Beta-Status)
 - Community von [@MCU](https://forum.iobroker.net/user/mcu):
   - Neuerungen in v3.2: https://mcuiobroker.gitbook.io/jarvis-infos/system-jarvis-neuigkeiten/aenderungen-in-v3.2.x
 - Forum: https://forum.iobroker.net/topic/68566/jarvis-v3-2-x-just-another-remarkable-vis-alpha-testing
